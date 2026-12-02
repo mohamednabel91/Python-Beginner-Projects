@@ -1,7 +1,7 @@
 """
 ==================================================
 Debugging & Code Review Exercises - Set 3
-Author: Mohamed Nabil
+Author: Mohamed Nabel
 Description: Practice challenges focusing on:
              - Logical operators (and vs or)
              - Variable Scope & NameError debugging

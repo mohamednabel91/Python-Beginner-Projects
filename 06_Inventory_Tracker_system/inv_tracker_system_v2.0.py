@@ -1,7 +1,7 @@
 """
 ==================================================
 Project 6: Inventory Tracker System (v2.0)
-Author: Mohamed Nabil
+Author: Mohamed Nabel
 Description: Persistent procurement & warehouse control system featuring:
              - JSON Data Persistence (Auto-Load & Save)
              - Modular Function Architecture

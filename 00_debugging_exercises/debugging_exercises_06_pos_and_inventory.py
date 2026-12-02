@@ -1,6 +1,6 @@
 # ==============================================================================
 # Debugging Exercises - Set 6: Inventory, Procurement & POS Logic (12 Challenges)
-# Author: Mohamed Nabil
+# Author: Mohamed Nabel
 # Format: Each challenge shows the original buggy snippet followed by the
 #         root-cause explanation and the fixed implementation.
 # ==============================================================================

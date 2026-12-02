@@ -2,7 +2,7 @@
 # Project 7: Supplier List Manager v3.0
 # Description: A CLI tool to add, view, search, update, and remove suppliers.
 # Built with: Python (Dictionaries, Functions, Loops, Defensive Input)
-# Developer: Mohamed Nabil
+# Developer: Mohamed Nabel (@mohamednabel91)
 # ==============================================================================
 
 def show_menu():

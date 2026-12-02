@@ -1,6 +1,6 @@
 # ==========================================
 # Number Guessing Game
-# Created by Mohamed Nabil
+# Created by Mohamed Nabel
 # ==========================================
 
 import random

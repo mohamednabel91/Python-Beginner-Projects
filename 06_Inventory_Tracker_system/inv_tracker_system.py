@@ -1,7 +1,7 @@
 """
 ==================================================
 Project 6: Inventory Tracker Mini System (v1.4)
-Author: Mohamed Nabil
+Author: Mohamed Nabel (@mohamednabel91)
 Description: Procurement & inventory control system featuring:
              - Capacity Management & Reorder Alerts
              - Financial Valuation (KWD)

@@ -1,7 +1,7 @@
 # """
 # ==================================================
 # Python Debugging & Logic Fixing Exercises
-# Author: Mohamed Nabil
+# Author: Mohamed Nabel
 # Description: Practice code reviews, bug fixing, variable scope, 
 #              and flow control in Python.
 # ==================================================

@@ -1,6 +1,6 @@
 # ==========================================
 # Simple & Continuous Calculator
-# Created by Mohamed Nabil
+# Created by Mohamed Nabel
 # ==========================================
 
 import sys

@@ -1,6 +1,6 @@
 # ==================================================
 # Dictionary Business Scenarios
-# Author: Mohamed Nabil
+# Author: Mohamed Nabel
 # Description:
 # Practical Dictionary Exercises Inspired by
 # Procurement, Logistics, Fleet Management,

@@ -1,6 +1,6 @@
 # ==========================================
 # Interactive Countdown Timer
-# Created by Mohamed Nabil
+# Created by Mohamed Nabel
 # ==========================================
 
 while True:

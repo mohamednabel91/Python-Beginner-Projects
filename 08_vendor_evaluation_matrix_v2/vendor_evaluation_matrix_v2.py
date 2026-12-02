@@ -3,7 +3,7 @@
 # Description: A CLI procurement decision-support tool to evaluate vendors using
 #              technical pass/fail screening and weighted commercial scoring.
 # Built with: Python (Nested Dictionaries, Functions, Loops, Tuples, Defensive Input)
-# Developer: Mohamed Nabil
+# Developer: Mohamed Nabel (@mohamednabel91)
 # ==============================================================================
 def add_new_vendor(vendors): # 1 . Adding Vendors
     """Adding Vendor With Full Process."""

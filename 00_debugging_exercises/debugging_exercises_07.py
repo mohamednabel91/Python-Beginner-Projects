@@ -1,6 +1,6 @@
 # ==============================================================================
 # Debugging Exercises - Set 09: Practical Business Logic (10 Scenarios)
-# Author: Mohamed Nabil (@MidoNabil91)
+# Author: Mohamed Nabel (@mohamednabel91)
 # Description: Real-world business debugging scenarios featuring the original
 #              buggy code, root-cause explanation, and the corrected solution.
 # ==============================================================================

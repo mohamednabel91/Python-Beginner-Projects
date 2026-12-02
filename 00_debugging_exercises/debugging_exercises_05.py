@@ -3,7 +3,7 @@
 # Description: 8 practical debugging challenges focused on inventory stock
 #              validation, nested dictionary iteration, accumulator scope,
 #              case-insensitive search, safe .get() lookups, and JSON handling.
-# Developer: Mohamed Nabil
+# Developer: Mohamed Nabel
 # ==============================================================================
 import json
 

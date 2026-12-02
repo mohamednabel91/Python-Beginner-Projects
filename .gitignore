@@ -1,5 +1,27 @@
-test_lab
-flower_shop
-my_work
-online_site
-.vscode
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local environment variables
+.env
+.env.*
+
+# Private projects
+/test_lab/
+/flower_shop/
+/my_work/
+/online_site/
+
+# Independent repositories
+/qr-studio/
+/supplier-quote-comparison/
+/operations-financial-erp-showcase/

@@ -1,7 +1,7 @@
 """
 ==================================================
 Project 6: Inventory Tracker System (v3.0 - OOP)
-Author: Mohamed Nabil (@MidoNabil91)
+Author: Mohamed Nabel (@mohamednabel91)
 Description: Object-Oriented procurement & warehouse control system featuring:
              - Encapsulated InventoryTracker Class Architecture
              - JSON Data Persistence (Auto-Load & Save)

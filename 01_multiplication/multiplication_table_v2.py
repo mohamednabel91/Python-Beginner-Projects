@@ -1,6 +1,6 @@
 # ==============================================================================
 # Interactive Multiplication Table Generator (v2.0)
-# Author: Mohamed Nabil (@MidoNabil91)
+# Author: Mohamed Nabel (@mohamednabel91)
 # Description: Dual-mode CLI multiplication trainer featuring customizable
 #              table generation (Learn Mode), randomized quizzes (Quiz Mode),
 #              mistake tracking, and defensive input validation.

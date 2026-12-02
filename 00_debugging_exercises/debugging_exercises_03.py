@@ -1,7 +1,7 @@
 # """
 # ==================================================
 # Python Debugging & Logic Challenges - Set 2
-# Author: Mohamed Nabil
+# Author: Mohamed Nabel
 # Description: Practice code reviews, error handling, default parameters, 
 #              and vendor selection logic in Python.
 # ==================================================

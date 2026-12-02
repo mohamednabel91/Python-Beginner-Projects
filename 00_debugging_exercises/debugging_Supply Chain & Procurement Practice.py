@@ -1,6 +1,6 @@
 """
 Python Debugging Challenges - Supply Chain & Procurement Practice
-Author: Mohammad Nabeel
+Author: Mohamed Nabel
 Focus: Dictionaries, Loops, Conditionals, Accumulators, and Error Handling (.get)
 """
 

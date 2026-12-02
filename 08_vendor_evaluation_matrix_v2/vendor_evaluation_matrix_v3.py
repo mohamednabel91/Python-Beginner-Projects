@@ -3,7 +3,7 @@
 # Description: A CLI procurement decision-support tool to evaluate vendors using
 #              technical pass/fail screening, weighted scoring, and JSON storage.
 # Built with: Python (JSON File Handling, Nested Dictionaries, Functions, Tuples)
-# Developer: Mohamed Nabil
+# Developer: Mohamed Nabel (@mohamednabel91)
 # ==============================================================================
 import json
 

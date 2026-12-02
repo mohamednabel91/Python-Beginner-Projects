@@ -1,6 +1,6 @@
 # ==============================================================================
 # Simple & Continuous Calculator (v3.0 - OOP Version)
-# Author: Mohamed Nabil (@MidoNabil91)
+# Author: Mohamed Nabel (@mohamednabel91)
 # Description: Object-Oriented CLI calculator encapsulating arithmetic
 #              operations, validation, and session history inside a Calculator class.
 # ==============================================================================

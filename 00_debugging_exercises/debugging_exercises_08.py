@@ -1,6 +1,6 @@
 # ==============================================================================
 # Debugging Exercises - Set 10: Object-Oriented Programming (OOP) (8 Challenges)
-# Author: Mohamed Nabil (@MidoNabil91)
+# Author: Mohamed Nabel (@mohamednabel91)
 # Description: Practical OOP debugging challenges covering self binding,
 #              instance vs class attributes, internal method calls, __repr__,
 #              return vs print in methods, mutable default dictionaries,

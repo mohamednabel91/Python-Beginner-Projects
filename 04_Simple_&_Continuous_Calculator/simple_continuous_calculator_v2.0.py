@@ -1,6 +1,6 @@
 # ==============================================================================
 # Simple & Continuous Calculator (v2.0)
-# Author: Mohamed Nabil (@MidoNabil91)
+# Author: Mohamed Nabel (@mohamednabel91)
 # Description: Modular CLI calculator supporting continuous chained operations,
 #              dictionary-mapped arithmetic functions, zero-division protection,
 #              defensive numeric validation, and session calculation history.

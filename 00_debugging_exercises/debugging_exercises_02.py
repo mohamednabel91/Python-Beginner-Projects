@@ -1,11 +1,12 @@
-# """
-# ==================================================
-# Python Debugging & Logic Fixing Exercises
-# Author: Mohamed Nabel
-# Description: Practice code reviews, bug fixing, variable scope, 
-#              and flow control in Python.
-# ==================================================
-# """
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_02.py
+# Description : Practices debugging loop counters, function returns, and arithmetic order.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 # ================================================
 # Challenge 1: Login Attempts Counter
 # Bug: Missing loop counter update causing infinite loop, and unconditional locked message outside the loop.

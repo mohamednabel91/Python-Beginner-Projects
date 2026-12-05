@@ -1,9 +1,11 @@
-# ==============================================================================
-# Project 7: Supplier List Manager
-# Description: A CLI tool to add, view, search, and remove suppliers.
-# Built with: Python (Lists, Loops, Conditionals, Defensive Input Handling)
-# Developer: Mohamed Nabel (@mohamednabel91)
-# ==============================================================================
+# =============================================================================
+# Project     : Supplier List Manager
+# File        : supplier_list_manager.py
+# Description : Runs a command-line tool for adding, viewing, searching, and removing suppliers.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 suppliers_list = []
 

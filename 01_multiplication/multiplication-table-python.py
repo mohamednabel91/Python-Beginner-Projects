@@ -1,7 +1,11 @@
-# ==========================================
-# Interactive Multiplication Table Generator
-# Created by Mohamed Nabel
-# ==========================================
+# =============================================================================
+# Project     : Interactive Multiplication Table Generator
+# File        : multiplication-table-python.py
+# Description : Generates a multiplication table for a number entered by the user.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 # First multiplication table
 number = int(input("Enter a number: "))

@@ -1,7 +1,11 @@
-# ==========================================
-# Interactive Countdown Timer
-# Created by Mohamed Nabel
-# ==========================================
+# =============================================================================
+# Project     : Interactive Countdown Timer
+# File        : interactive_countdown_timer.py
+# Description : Counts down from a number entered by the user and offers to restart.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 while True:
 

@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_04.py
+# Description : Practices debugging logical conditions, variable scope, division guards, and return values.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 ==================================================
 Debugging & Code Review Exercises - Set 3

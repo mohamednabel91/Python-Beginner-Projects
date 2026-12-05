@@ -1,11 +1,11 @@
-# ==================================================
-# Dictionary Business Scenarios
-# Author: Mohamed Nabel
-# Description:
-# Practical Dictionary Exercises Inspired by
-# Procurement, Logistics, Fleet Management,
-# Inventory Control, and Supplier Evaluation.
-# ==================================================
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : dictionary_business_scenarios.py
+# Description : Practices dictionary operations through procurement, logistics, fleet, inventory, and supplier scenarios.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 
 # ==================================================

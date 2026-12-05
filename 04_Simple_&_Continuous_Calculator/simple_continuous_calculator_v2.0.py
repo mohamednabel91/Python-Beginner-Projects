@@ -1,10 +1,11 @@
-# ==============================================================================
-# Simple & Continuous Calculator (v2.0)
-# Author: Mohamed Nabel (@mohamednabel91)
-# Description: Modular CLI calculator supporting continuous chained operations,
-#              dictionary-mapped arithmetic functions, zero-division protection,
-#              defensive numeric validation, and session calculation history.
-# ==============================================================================
+# =============================================================================
+# Project     : Simple & Continuous Calculator
+# File        : simple_continuous_calculator_v2.0.py
+# Description : Runs a calculator with dictionary-based operation selection, validated input, and session history.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 
 def add(num1, num2):

@@ -1,7 +1,11 @@
-# ==========================================
-# Supplier Evaluation System
-# Created by Mohamed Nabel
-# ==========================================
+# =============================================================================
+# Project     : Supplier Evaluation System
+# File        : supplier_evaluation_system.py
+# Description : Scores suppliers on quality, delivery, and price and reports their approval and risk status.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 def header():
     print("=" * 40)

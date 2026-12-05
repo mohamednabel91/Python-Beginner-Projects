@@ -1,11 +1,11 @@
-# """
-# ==================================================
-# Python Debugging & Logic Fixing Exercises
-# Author: Mohamed Nabel
-# Description: Practice code reviews, bug fixing, variable scope, 
-#              and flow control in Python.
-# ==================================================
-# """
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_01.py
+# Description : Practices debugging conditionals, loops, and stock checks through business examples.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 # ================================================
 # Challenge 1: Discount Function (Return vs Print)

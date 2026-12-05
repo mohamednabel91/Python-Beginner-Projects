@@ -1,10 +1,12 @@
-# ==============================================================================
-# Project 8: Vendor Evaluation Matrix v2.0
-# Description: A CLI procurement decision-support tool to evaluate vendors using
-#              technical pass/fail screening and weighted commercial scoring.
-# Built with: Python (Nested Dictionaries, Functions, Loops, Tuples, Defensive Input)
-# Developer: Mohamed Nabel (@mohamednabel91)
-# ==============================================================================
+# =============================================================================
+# Project     : Vendor Evaluation Matrix
+# File        : vendor_evaluation_matrix_v2.py
+# Description : Screens vendors against a technical threshold and ranks those that pass by weighted scores.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 def add_new_vendor(vendors): # 1 . Adding Vendors
     """Adding Vendor With Full Process."""
     #All in put it's about percent between 1 to 100 so it's not the main prices and delivery .

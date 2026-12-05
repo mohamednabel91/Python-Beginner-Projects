@@ -1,9 +1,12 @@
-# ==============================================================================
-# Debugging Exercises - Set 6: Inventory, Procurement & POS Logic (12 Challenges)
-# Author: Mohamed Nabel
-# Format: Each challenge shows the original buggy snippet followed by the
-#         root-cause explanation and the fixed implementation.
-# ==============================================================================
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_06_pos_and_inventory.py
+# Description : Presents debugging exercises and fixes for point-of-sale billing, inventory, and procurement logic.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 import json
 
 

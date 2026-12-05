@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : dictionaries_supply_chain_training.py
+# Description : Practices dictionary operations using supply chain, procurement, and inventory examples.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 Python Dictionaries Training: Supply Chain, Procurement & Inventory Management
 Description: Practical exercises progressing from basic dictionary CRUD operations

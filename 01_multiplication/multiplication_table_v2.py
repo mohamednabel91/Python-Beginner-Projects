@@ -1,10 +1,11 @@
-# ==============================================================================
-# Interactive Multiplication Table Generator (v2.0)
-# Author: Mohamed Nabel (@mohamednabel91)
-# Description: Dual-mode CLI multiplication trainer featuring customizable
-#              table generation (Learn Mode), randomized quizzes (Quiz Mode),
-#              mistake tracking, and defensive input validation.
-# ==============================================================================
+# =============================================================================
+# Project     : Interactive Multiplication Table Generator
+# File        : multiplication_table_v2.py
+# Description : Generates customizable multiplication tables and runs quizzes that track scores and mistakes.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 import random
 

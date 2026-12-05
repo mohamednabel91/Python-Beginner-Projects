@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Inventory Tracker System
+# File        : inv_tracker_system_v3.0.py
+# Description : Uses an inventory tracker class to record stock movements, report stock levels, and save records to JSON.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 ==================================================
 Project 6: Inventory Tracker System (v3.0 - OOP)

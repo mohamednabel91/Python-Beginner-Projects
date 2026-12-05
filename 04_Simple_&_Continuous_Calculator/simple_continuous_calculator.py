@@ -1,7 +1,11 @@
-# ==========================================
-# Simple & Continuous Calculator
-# Created by Mohamed Nabel
-# ==========================================
+# =============================================================================
+# Project     : Simple & Continuous Calculator
+# File        : simple_continuous_calculator.py
+# Description : Runs an interactive calculator with basic arithmetic operations and division guards.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 import sys
 

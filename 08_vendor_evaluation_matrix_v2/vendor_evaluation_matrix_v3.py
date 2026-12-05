@@ -1,10 +1,12 @@
-# ==============================================================================
-# Project 8: Vendor Evaluation Matrix v3.0 (JSON Persistent)
-# Description: A CLI procurement decision-support tool to evaluate vendors using
-#              technical pass/fail screening, weighted scoring, and JSON storage.
-# Built with: Python (JSON File Handling, Nested Dictionaries, Functions, Tuples)
-# Developer: Mohamed Nabel (@mohamednabel91)
-# ==============================================================================
+# =============================================================================
+# Project     : Vendor Evaluation Matrix
+# File        : vendor_evaluation_matrix_v3.py
+# Description : Screens and ranks vendors using weighted scores and stores vendor records in JSON.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 import json
 
 def load_vendors():

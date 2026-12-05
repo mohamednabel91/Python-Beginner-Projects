@@ -1,7 +1,11 @@
-# ==========================================
-# Number Guessing Game
-# Created by Mohamed Nabel
-# ==========================================
+# =============================================================================
+# Project     : Number Guessing Game
+# File        : number_guessing_game.py
+# Description : Runs a number guessing game with hints, an attempt limit, and a restart option.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 import random
 

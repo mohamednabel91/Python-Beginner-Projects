@@ -1,11 +1,12 @@
-# ==============================================================================
-# Debugging Exercises - Set 10: Object-Oriented Programming (OOP) (8 Challenges)
-# Author: Mohamed Nabel (@mohamednabel91)
-# Description: Practical OOP debugging challenges covering self binding,
-#              instance vs class attributes, internal method calls, __repr__,
-#              return vs print in methods, mutable default dictionaries,
-#              encapsulation/validation guards, and JSON serialization.
-# ==============================================================================
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_08.py
+# Description : Practices debugging object-oriented code, including method binding, shared state, and JSON serialization.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 import json
 
 

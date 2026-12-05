@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Inventory Tracker System
+# File        : inv_tracker_system.py
+# Description : Tracks stock changes, inventory value, and storage utilization for a single item.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 ==================================================
 Project 6: Inventory Tracker Mini System (v1.4)

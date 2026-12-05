@@ -1,9 +1,11 @@
-# ==============================================================================
-# Simple & Continuous Calculator (v3.0 - OOP Version)
-# Author: Mohamed Nabel (@mohamednabel91)
-# Description: Object-Oriented CLI calculator encapsulating arithmetic
-#              operations, validation, and session history inside a Calculator class.
-# ==============================================================================
+# =============================================================================
+# Project     : Simple & Continuous Calculator
+# File        : simple_continuous_calculator_v3.0.py
+# Description : Uses a calculator class to manage arithmetic operations, input validation, and session history.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 
 class Calculator:

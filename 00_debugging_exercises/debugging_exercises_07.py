@@ -1,9 +1,11 @@
-# ==============================================================================
-# Debugging Exercises - Set 09: Practical Business Logic (10 Scenarios)
-# Author: Mohamed Nabel (@mohamednabel91)
-# Description: Real-world business debugging scenarios featuring the original
-#              buggy code, root-cause explanation, and the corrected solution.
-# ==============================================================================
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_07.py
+# Description : Presents buggy business logic, its causes, and fixes for discounts, stock, and input validation.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 
 # ------------------------------------------------------------------------------

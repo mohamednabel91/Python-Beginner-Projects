@@ -1,10 +1,12 @@
-# ==============================================================================
-# Debugging & Code Review Practice — Set 7 (Warehouse & JSON Persistence)
-# Description: 8 practical debugging challenges focused on inventory stock
-#              validation, nested dictionary iteration, accumulator scope,
-#              case-insensitive search, safe .get() lookups, and JSON handling.
-# Developer: Mohamed Nabel
-# ==============================================================================
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_05.py
+# Description : Practices debugging warehouse stock operations, dictionary logic, and JSON persistence.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 import json
 
 

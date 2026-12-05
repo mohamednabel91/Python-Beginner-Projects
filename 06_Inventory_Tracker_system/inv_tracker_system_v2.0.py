@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Inventory Tracker System
+# File        : inv_tracker_system_v2.0.py
+# Description : Tracks stock movements and reorder levels for multiple materials and saves records to JSON.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 ==================================================
 Project 6: Inventory Tracker System (v2.0)

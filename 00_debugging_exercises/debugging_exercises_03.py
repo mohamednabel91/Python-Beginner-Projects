@@ -1,11 +1,11 @@
-# """
-# ==================================================
-# Python Debugging & Logic Challenges - Set 2
-# Author: Mohamed Nabel
-# Description: Practice code reviews, error handling, default parameters, 
-#              and vendor selection logic in Python.
-# ==================================================
-# """
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_exercises_03.py
+# Description : Practices debugging procurement functions, boundary checks, default arguments, and error handling.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
 
 # ================================================
 # Challenge 1: Safety Stock Reorder Threshold

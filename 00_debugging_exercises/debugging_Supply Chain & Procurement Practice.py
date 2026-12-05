@@ -1,3 +1,12 @@
+# =============================================================================
+# Project     : Debugging and Code Review Exercises
+# File        : debugging_Supply Chain & Procurement Practice.py
+# Description : Presents debugging challenges based on supply chain and procurement workflows.
+# Author      : Mohamed Nabel
+# GitHub      : https://github.com/mohamednabel91
+# Copyright   : (c) 2026 Mohamed Nabel
+# =============================================================================
+
 """
 Python Debugging Challenges - Supply Chain & Procurement Practice
 Author: Mohamed Nabel

@@ -7,23 +7,38 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
-while True:
+import time
 
-    number = int(input("Enter your number to count down: "))
 
-    while number >= 0:
+def main():
+    while True:
+        # Get and validate user input
+        try:
+            number = int(input("Enter your number to count down: "))
+        except ValueError:
+            print("Invalid input. Please enter a valid number.")
+            continue
 
-        print(f"Countdown: {number}")
+        if number <= 0:
+            print("Invalid input. Please enter a positive number.")
+            continue
 
-        if number == 0:
-            print("🎉 Time is up!")
+        # Run the countdown
+        while number > 0:
+            print(f"Countdown: {number}")
+            time.sleep(1)  # Wait 1 second between each count
+            number -= 1
 
-        number -= 1
+        # Print message after the loop finishes
+        print("🎉 Time is up!")
 
-    user_choice = input(
-        "\nDo you want another countdown? (y/n): "
-    ).lower().strip()
+        # Ask the user to restart
+        user_choice = input("\nDo you want another countdown? (y/n): ").lower().strip()
 
-    if user_choice == "n":
-        print("\nThanks for using the Countdown Timer!")
-        break
+        if user_choice != "y":
+            print("\nThanks for using the Countdown Timer!")
+            break
+
+
+if __name__ == "__main__":
+    main()

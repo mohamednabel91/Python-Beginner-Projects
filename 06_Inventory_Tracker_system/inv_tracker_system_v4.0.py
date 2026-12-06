@@ -9,7 +9,7 @@
 
 """
 ==================================================
-Project 6: Inventory Tracker System (v4.1 - Excel Edition, Hardened)
+Project 6: Inventory Tracker System (v4.0 - Excel Edition, Hardened)
 Author: Mohamed Nabel (@mohamednabel91)
 Description: Object-Oriented procurement & warehouse control system featuring:
              - Full Excel (.xlsx) Database Persistence using openpyxl
@@ -705,7 +705,7 @@ class InventoryTracker:
     # --- CLI Interface ---
     def show_menu(self):
         print("\n" + "=" * 50)
-        print("   📦 INVENTORY TRACKER SYSTEM (v4.1 - Excel)")
+        print("   📦 INVENTORY TRACKER SYSTEM (v4.0 - Excel)")
         print("=" * 50)
         print("1. Add New Material")
         print("2. Receive Stock (IN)")

@@ -31,6 +31,10 @@ class TestAskScore(unittest.TestCase):
         self.assertEqual(ask_score("Score: "), 0.0)
         self.assertEqual(ask_score("Score: "), 100.0)
 
+    @patch("builtins.input", side_effect=["nan", "60"])
+    def test_nan_is_rejected(self, _):
+        self.assertEqual(ask_score("Score: "), 60.0)
+
 
 if __name__ == "__main__":
     unittest.main()

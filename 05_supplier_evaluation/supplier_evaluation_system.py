@@ -39,7 +39,7 @@ def ask_score(prompt):
             print("Invalid input. Please enter a valid number.")
             continue
 
-        if value < 0 or value > 100:
+        if not 0 <= value <= 100:
             print("Score must be between 0 and 100.")
             continue
         return value

@@ -43,6 +43,7 @@ A simple countdown timer that:
 * Displays a completion message
 * Allows the user to start another countdown
 * Exits when requested
+* Rejects text, zero, and negative input, and waits one second between counts; covered by `test_countdown.py`
 
 ### 3. Number Guessing Game
 
@@ -54,6 +55,7 @@ A simple guessing game that:
 * Limits the player to 10 attempts
 * Allows the player to restart the game
 * Displays a Game Over message when attempts run out
+* Uses `ask_guess`, `check_guess`, and `main`; invalid input does not use an attempt. Covered by `test_number_guessing.py`
 
 ### 4. Simple & Continuous Calculator
 
@@ -76,20 +78,23 @@ A practical procurement-focused application that:
 * Features modular Python functions for clean code architecture
 * Formats output into a clean, professional summary report
 * Implements continuous evaluation loops to evaluate multiple suppliers
+* Uses `ask_score` to re-prompt for text, scores outside 0–100, and NaN; covered by `test_supplier_evaluation.py`
 
 ### 6. Inventory Tracker System 📦
 
-(`inv_tracker_system.py` v1.4, `inv_tracker_system_v2.0.py`, & `inv_tracker_system_v3.0.py`) — v3.0 (OOP)
+(`inv_tracker_system.py` v1.4, `inv_tracker_system_v2.0.py`, `inv_tracker_system_v3.0.py`, & `inv_tracker_system_v4.0.py`) — v4.0 (Excel Edition)
 
 A persistent, dictionary-driven warehouse and procurement inventory control system upgraded from a single-item session tracker (`v1.4`) to a full multi-SKU database architecture:
 
 * **Multi-SKU Nested Dictionary Architecture (`v2.0`):** Manages unlimited materials indexed by unique `material_code`, storing item name, category, current stock, custom `max_capacity`, custom `reorder_point`, and `unit_price` (KWD).
-* **JSON Data Persistence:** Automatically loads and saves all inventory records and movement logs via `inv_tracker.json` (`load_invtracker` / `save_invtracker`), preserving data across sessions with `FileNotFoundError` and `JSONDecodeError` protection.
+* **JSON Data Persistence (`v2.0` and `v3.0`):** Loads and saves inventory records and movement logs via `inv_tracker.json` (`load_invtracker` / `save_invtracker`).
 * **Stock Movement & Capacity Enforcement:** Supports `OPENING`, `IN` (Receive), and `OUT` (Issue) transactions with strict validation against negative values, out-of-stock issues, and maximum warehouse capacity limits.
 * **Automated Reorder Alert Report:** Dedicated alert engine (`reorder_report`) scans all SKUs and flags items reaching or falling below their custom `reorder_point` (`stock <= reorder_point`).
 * **Financial Valuation & Occupancy KPIs:** Generates a full warehouse valuation report (`view_inventory`) calculating per-item value, occupancy rate (`%`), and total warehouse valuation in KWD (`:.3f`).
 * **Timestamped Audit Trail (Bin Card):** Logs every inventory movement with `datetime` timestamps (`YYYY-MM-DD HH:MM`), transaction type, quantity, and running balance (`view_transactions`).
 * **Object-Oriented Architecture (`v3.0`):** Encapsulates inventory state (`self.data`), file persistence, stock movements, and reporting methods inside a cohesive `InventoryTracker` class.
+* **Excel Storage (`v4.0`):** Uses `openpyxl` (listed in `requirements.txt`) to store inventory and transaction records in separate sheets and export a dated, formatted reorder report.
+* **Safer Excel Handling (`v4.0`):** Validates workbook data, stores text fields as text, saves through a temporary file with a backup, and detects external changes before saving.
 
 ### 7. Supplier List Manager 📦
 
@@ -113,6 +118,7 @@ A modular procurement decision-support CLI application designed to evaluate and 
 * **Technical Qualification Engine:** Automatically classifies vendors as *Passed* or *Rejected* based on the mandatory technical threshold (`>= 70`), simulating real RFQ technical evaluation workflows.
 * **Weighted Commercial Scoring:** Calculates overall commercial performance dynamically using procurement weights (**Price: 40%**, **Quality: 35%**, **Delivery: 25%**).
 * **Winner Selection Engine (`find_best_vendor`):** Iterates through qualified vendors and returns a tuple `(best_score, best_vendor)` to generate a formatted Best Vendor Award Report.
+* **Zero-Score Selection (`v3.0`):** Selects a qualified vendor even when the weighted score is zero; covered by `test_vendor_matrix.py`.
 * **JSON Data Persistence (`v3.0`):** Automatically saves and loads vendor evaluation records using a local `vendors.json` file (`json.load` / `json.dump`) so data persists across sessions.
 * **Defensive Input & Edge-Case Protection:** Enforces strict `0–100` score boundaries, prevents duplicate vendor entries, handles `ValueError` and `FileNotFoundError` exceptions, and safely manages empty or unqualified vendor lists.
 

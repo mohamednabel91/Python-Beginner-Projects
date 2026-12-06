@@ -9,45 +9,60 @@
 
 import random
 
-print("=" * 50)
-print("🎯 Number Guessing Game")
-print("Try to guess the secret number!")
-print("=" * 50)
 
-while True:
+def header():
+    print("=" * 50)
+    print("🎯 Number Guessing Game")
+    print("Try to guess the secret number between 1 and 100!")
+    print("=" * 50)
 
-    # Generate a random number between 1 and 100
-    secret_number = random.randint(1, 100)
+def ask_guess(prompt):
+    while True:
+        try:
+            value = int(input(prompt))
+            if 1 <= value <= 100:
+                return value
+            else:
+                print("❌ Invalid input. Please enter a number between 1 and 100.")
+        except ValueError:
+            print("❌ Invalid input. Please enter a valid integer.")
 
-    # Track player attempts
-    attempts = 1
+def check_guess(guess, secret, attempts):
+    if guess == secret:
+        print("🎉 Congratulations! Correct answer.")
+        print(f"You won after {attempts} attempts!")
+        return True
+    elif guess > secret:
+        print("💡 The target number is smaller than that!")
+    else:
+        print("💡 The target number is greater than this!")
+    return False
 
-    while attempts < 11:
 
-        guess = int(input("Guess number 🎯 = "))
+def main():
+    header()
 
-        if guess == secret_number:
-            print("🎉 Congratulations! Correct answer.")
-            print(f"You won after {attempts} attempts!")
+    while True:
+        secret_number = random.randint(1, 100)
+        attempts = 1
+        max_attempts = 10
+
+        while attempts <= max_attempts:
+            print(f"\nAttempt {attempts}/{max_attempts}")
+            guess = ask_guess("Guess number 🎯 = ")
+
+            if check_guess(guess, secret_number, attempts):
+                break
+
+            attempts += 1
+        else:
+            print(f"\n💀 Game Over! The number was {secret_number}")
+
+        play_again = input("\nPlay Again? (y/n): ").lower().strip()
+        if play_again != "y":
+            print("👋 Thanks for playing!")
             break
 
-        elif guess > secret_number:
-            print("💡 The target number is smaller than that!")
 
-        else:
-            print("💡 The target number is greater than this!")
-
-        attempts += 1
-
-    # Player used all attempts
-    if attempts == 11:
-        print(f"💀 Game Over! The number was {secret_number}")
-
-    # Ask to play again
-    play_again = input(
-        "\nPlay Again? (y/n): "
-    ).lower().strip()
-
-    if play_again != "y":
-        print("👋 Thanks for playing!")
-        break
+if __name__ == "__main__":
+    main()

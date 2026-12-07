@@ -82,19 +82,33 @@ A practical procurement-focused application that:
 
 ### 6. Inventory Tracker System 📦
 
-(`inv_tracker_system.py` v1.4, `inv_tracker_system_v2.0.py`, `inv_tracker_system_v3.0.py`, & `inv_tracker_system_v4.0.py`) — v4.0 (Excel Edition)
+(`inv_tracker_system.py`) — v4.1 (Excel Edition)
 
-A persistent, dictionary-driven warehouse and procurement inventory control system upgraded from a single-item session tracker (`v1.4`) to a full multi-SKU database architecture:
+A warehouse and procurement inventory tracker that started as a single-item session script and grew, version by version, into a multi-SKU system that stores its data in Excel. The repo keeps only the latest version; earlier versions are in the Git history.
 
-* **Multi-SKU Nested Dictionary Architecture (`v2.0`):** Manages unlimited materials indexed by unique `material_code`, storing item name, category, current stock, custom `max_capacity`, custom `reorder_point`, and `unit_price` (KWD).
-* **JSON Data Persistence (`v2.0` and `v3.0`):** Loads and saves inventory records and movement logs via `inv_tracker.json` (`load_invtracker` / `save_invtracker`).
-* **Stock Movement & Capacity Enforcement:** Supports `OPENING`, `IN` (Receive), and `OUT` (Issue) transactions with strict validation against negative values, out-of-stock issues, and maximum warehouse capacity limits.
-* **Automated Reorder Alert Report:** Dedicated alert engine (`reorder_report`) scans all SKUs and flags items reaching or falling below their custom `reorder_point` (`stock <= reorder_point`).
-* **Financial Valuation & Occupancy KPIs:** Generates a full warehouse valuation report (`view_inventory`) calculating per-item value, occupancy rate (`%`), and total warehouse valuation in KWD (`:.3f`).
-* **Timestamped Audit Trail (Bin Card):** Logs every inventory movement with `datetime` timestamps (`YYYY-MM-DD HH:MM`), transaction type, quantity, and running balance (`view_transactions`).
-* **Object-Oriented Architecture (`v3.0`):** Encapsulates inventory state (`self.data`), file persistence, stock movements, and reporting methods inside a cohesive `InventoryTracker` class.
-* **Excel Storage (`v4.0`):** Uses `openpyxl` (listed in `requirements.txt`) to store inventory and transaction records in separate sheets and export a dated, formatted reorder report.
-* **Safer Excel Handling (`v4.0`):** Validates workbook data, stores text fields as text, saves through a temporary file with a backup, and detects external changes before saving.
+* **Multi-SKU Inventory:** Manages any number of materials by unique `material_code`, with item name, category, current stock, `max_capacity`, `reorder_point`, and `unit_price` (KWD).
+* **Stock Movements & Capacity Limits:** Records `OPENING`, `IN` (Receive), and `OUT` (Issue) movements and rejects negative quantities, issues larger than the available stock, and receipts above the maximum capacity.
+* **Reorder Alert Report:** `reorder_report` lists every item at or below its `reorder_point` and can export the list to a formatted Excel file.
+* **Valuation & Occupancy:** `view_inventory` shows the value of each item, its occupancy rate (`%`), and the total warehouse value in KWD (`:.3f`).
+* **Bin Card (Audit Trail):** Every movement is logged with a `YYYY-MM-DD HH:MM` timestamp, type, quantity, and running balance (`view_transactions`).
+* **Excel Storage:** Uses `openpyxl` (listed in `requirements.txt`) to keep inventory and transactions in separate sheets of one workbook.
+* **Safe Saving:** Text fields are stored as text, saves go through a temporary file with a backup, and changes made to the file in Excel while the program is open are detected before saving.
+
+#### Safer Exit & Data Checks (v4.1)
+
+* **Save a copy on exit:** If the file was changed in Excel and you choose not to overwrite it, you can type `c` at exit to save your work to a new timestamped file instead of losing it.
+* **Bin Card checks on load:** Each transaction row must have a valid date, a material code that exists in the Inventory sheet, and a New Balance that matches the movement. The last balance of each item must also match its Current Stock. Dates retyped in Excel are accepted.
+* **Unique report names:** Reorder reports and saved copies include the time (`HHMMSS`), so a second export on the same day no longer replaces the first.
+
+> Workbooks with inconsistent data that loaded in v4.0 may now be refused. The program lists the rows to fix.
+
+#### Version History
+
+* **v4.1:** Save-a-copy option at exit, Bin Card validation (dates, codes, balances, stock), and time-stamped report names.
+* **v4.0:** Moved storage from JSON to Excel, added the Excel reorder report, safe saving with a backup, and detection of outside changes.
+* **v3.0:** Rebuilt as an `InventoryTracker` class that holds the data, file handling, stock movements, and reports.
+* **v2.0:** Multi-SKU inventory with JSON persistence (`inv_tracker.json`), the Bin Card, reorder alerts, and KWD valuation.
+* **v1.4:** Single-item stock tracker for one session.
 
 ### 7. Supplier List Manager 📦
 

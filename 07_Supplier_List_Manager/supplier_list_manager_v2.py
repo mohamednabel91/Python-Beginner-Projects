@@ -7,6 +7,7 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+
 def login():
     attempts = 0
     while attempts < 3:
@@ -20,9 +21,10 @@ def login():
     print("🔒 Account locked! Too many failed attempts.")
     return False
 
+
 suppliers = {
     "kgl": {"category": "Logistics", "status": "Approved"},
-    "agility": {"category": "Freight", "status": "Conditional"}
+    "agility": {"category": "Freight", "status": "Conditional"},
 }
 
 users = {"nabel": "1234", "admin": "0000"}
@@ -64,8 +66,10 @@ while True:
         else:
             add_supp_cat = input("\n♻️ Please enter supplier category: ").lower().strip()
             add_supp_stat = input("\n📌 Please enter supplier status: ").title().strip()
-            suppliers[add_supplier] = {"category": add_supp_cat,
-                                       "status": add_supp_stat}
+            suppliers[add_supplier] = {
+                "category": add_supp_cat,
+                "status": add_supp_stat,
+            }
             print(f"✅ Success: Supplier '{add_supplier}' added successfully!")
 
     # 2. View suppliers
@@ -77,8 +81,10 @@ while True:
             print("         SUPPLIERS LIST SUMMARY")
             print("=" * 41)
             print(f"🏢 Total Suppliers List is : {len(suppliers)}")
-            for name , info in suppliers.items():
-                print(f"🏢 {name.title()} | {info['status'].title()} | {info['category'].title()}")
+            for name, info in suppliers.items():
+                print(
+                    f"🏢 {name.title()} | {info['status'].title()} | {info['category'].title()}"
+                )
             print("=" * 41)
 
     # 3. Search for supplier
@@ -87,35 +93,41 @@ while True:
         found = False
         for name, info in suppliers.items():
             if search_user in name:
-                print(f"✅ Found: {name.title()} | Category: {info['category'].title()} | Status: {info['status']}")
+                print(
+                    f"✅ Found: {name.title()} | Category: {info['category'].title()} | Status: {info['status']}"
+                )
                 found = True
         if not found:
             print(f"❌ Not Found: No supplier matching '{search_user}'.")
-    
+
     # 4. Update supplier :
     elif user_input == 4:
         update_name = input("\n📋 Name the supplier to update: ").lower().strip()
         if update_name in suppliers:
             new_status = input("New Status For the supplier: ").strip().title()
             suppliers[update_name]["status"] = new_status
-            print(f"✅ Success: '{update_name.title()}' status updated to '{new_status}'.")
+            print(
+                f"✅ Success: '{update_name.title()}' status updated to '{new_status}'."
+            )
         else:
             print(f"❌ Error: Supplier '{update_name}' not found!")
-    
+
     # 5. Delete supplier
     elif user_input == 5:
         remove_supplier = input("\n🗑️  Name the supplier to delete: ").lower().strip()
         if remove_supplier in suppliers:
             del suppliers[remove_supplier]
-            print(f"✅ Success: Supplier '{remove_supplier.title()}' removed successfully.")
+            print(
+                f"✅ Success: Supplier '{remove_supplier.title()}' removed successfully."
+            )
         else:
             print(f"❌ Error: Supplier '{remove_supplier}' not found!")
-    
+
     # 6. Exit
     elif user_input == 6:
         print("\n👋 Thank you for using Supplier List Manager. See you soon!")
         break
-    
+
     # Wrong choice (1-6)
     else:
         print("\n⚠️  Invalid choice! Please select a number between 1 and 6.")

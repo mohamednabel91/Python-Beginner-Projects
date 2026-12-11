@@ -18,7 +18,6 @@ print("-" * 30)
 
 # Generate additional tables
 while True:
-
     number = int(input("Enter a new number (0 to exit): "))
 
     # Exit condition

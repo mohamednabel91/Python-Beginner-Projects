@@ -29,7 +29,7 @@ def modulo(num1, num2):
 
 
 def power(num1, num2):
-    return num1 ** num2
+    return num1**num2
 
 
 OPERATIONS = {
@@ -94,10 +94,14 @@ def main():
             print("=" * 50)
 
             while True:
-                choice = input(
-                    f"Type 'y' to continue with {total}, 'n' for new calculation, "
-                    "'h' for history, or 'q' to quit: "
-                ).lower().strip()
+                choice = (
+                    input(
+                        f"Type 'y' to continue with {total}, 'n' for new calculation, "
+                        "'h' for history, or 'q' to quit: "
+                    )
+                    .lower()
+                    .strip()
+                )
 
                 if choice == "h":
                     show_history(history)

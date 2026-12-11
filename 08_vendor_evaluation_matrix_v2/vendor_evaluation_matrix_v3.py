@@ -12,7 +12,7 @@ import json
 
 def load_vendors():
     try:
-        with open("vendors.json", "r", encoding="utf-8") as file:
+        with open("vendors.json", encoding="utf-8") as file:
             return json.load(file)
     except (FileNotFoundError, json.JSONDecodeError):
         return {}

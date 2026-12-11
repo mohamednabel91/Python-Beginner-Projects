@@ -16,6 +16,7 @@ def header():
     print("Try to guess the secret number between 1 and 100!")
     print("=" * 50)
 
+
 def ask_guess(prompt):
     while True:
         try:
@@ -26,6 +27,7 @@ def ask_guess(prompt):
                 print("❌ Invalid input. Please enter a number between 1 and 100.")
         except ValueError:
             print("❌ Invalid input. Please enter a valid integer.")
+
 
 def check_guess(guess, secret, attempts):
     if guess == secret:

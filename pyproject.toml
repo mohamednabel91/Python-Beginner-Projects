@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 88
+extend-exclude = [".venv", "00_debugging_exercises"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]

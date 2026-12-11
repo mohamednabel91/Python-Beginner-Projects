@@ -1,5 +1,7 @@
 # Python Beginner Projects 🐍
 
+[![tests](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml)
+
 A structured collection of beginner-friendly Python projects and debugging exercises created while mastering Python fundamentals, logic design, and clean coding standards.
 
 This repository focuses on practical problem-solving, real-world supply chain scenarios, data handling, modular function design, and hands-on code reviews.
@@ -199,6 +201,12 @@ The objective is not only learning Python syntax but also developing problem-sol
 * 📊 Supply Chain & Procurement-Focused Scenarios.
 * 📊 Progressive Refactoring & Code Review Practice.
 * 📊 Dictionary-Based, OOP & JSON-Persistent Business Applications.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 

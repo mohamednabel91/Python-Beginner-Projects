@@ -7,9 +7,10 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
-def add_new_vendor(vendors): # 1 . Adding Vendors
+
+def add_new_vendor(vendors):  # 1 . Adding Vendors
     """Adding Vendor With Full Process."""
-    #All in put it's about percent between 1 to 100 so it's not the main prices and delivery .
+    # All in put it's about percent between 1 to 100 so it's not the main prices and delivery .
     # 1. Name
     while True:
         name = input("Vendor name: ").strip().lower()
@@ -20,8 +21,8 @@ def add_new_vendor(vendors): # 1 . Adding Vendors
             print(f"⚠️ '{name.title()}' already exists!")
             return False
         break
-    
-# 2. Price Score
+
+    # 2. Price Score
     while True:
         try:
             price = float(input("Price score (0-100): "))
@@ -31,7 +32,7 @@ def add_new_vendor(vendors): # 1 . Adding Vendors
             break
         except ValueError:
             print("⚠️ Invalid price! Enter a number.")
-    
+
     # 3. Delivery Score
     while True:
         try:
@@ -41,7 +42,7 @@ def add_new_vendor(vendors): # 1 . Adding Vendors
                 continue
             break
         except ValueError:
-            print("⚠️ Invalid number! Enter a number.")    
+            print("⚠️ Invalid number! Enter a number.")
     # 4. Quality
     while True:
         try:
@@ -52,7 +53,7 @@ def add_new_vendor(vendors): # 1 . Adding Vendors
             break
         except ValueError:
             print("⚠️ Invalid quality! Enter a number.")
-    
+
     # 5. Technical
     while True:
         try:
@@ -63,29 +64,33 @@ def add_new_vendor(vendors): # 1 . Adding Vendors
             break
         except ValueError:
             print("⚠️ Invalid score! Enter a number.")
-    
+
     # 6. Adding .. Process
     vendors[name] = {
         "price": price,
         "delivery": delivery,
         "quality": quality,
-        "technical": technical
+        "technical": technical,
     }
     print(f"✅ '{name.title()}' added successfully!")
     return True
 
 
-def technical_status(score): # # Returns Passed or Rejected based on technical score
+def technical_status(score):  # # Returns Passed or Rejected based on technical score
     if score >= 70:
         return "Passed"
     return "Rejected"
 
 
-def calculate_weighted_score(vendor_info): # # Calculate weighted commercial score
-    return ((vendor_info["price"] * 0.40) + (vendor_info["delivery"] * 0.25) + (vendor_info["quality"] * 0.35))
+def calculate_weighted_score(vendor_info):  # # Calculate weighted commercial score
+    return (
+        (vendor_info["price"] * 0.40)
+        + (vendor_info["delivery"] * 0.25)
+        + (vendor_info["quality"] * 0.35)
+    )
 
 
-def view_vendors(vendors): # 2 . View Vendors
+def view_vendors(vendors):  # 2 . View Vendors
     if not vendors:
         print("\n📭 No vendors added yet!")
         return
@@ -102,7 +107,7 @@ def view_vendors(vendors): # 2 . View Vendors
         print("=" * 40)
 
 
-def find_best_vendor(vendors): # Help to get the best Vendor. # Supp Add
+def find_best_vendor(vendors):  # Help to get the best Vendor. # Supp Add
     best_score = 0
     best_vendor = ""
     for vendor, info in vendors.items():
@@ -115,8 +120,8 @@ def find_best_vendor(vendors): # Help to get the best Vendor. # Supp Add
     return (best_score, best_vendor)
 
 
-def show_menu(): # Only Print Main Menu #
-    """ Displays the list of options to the user. """
+def show_menu():  # Only Print Main Menu #
+    """Displays the list of options to the user."""
     print("\n" + "📋 " + "=" * 38)
     print(" 1. ➕ Add Vendor")
     print(" 2. 👁️  View Vendor")
@@ -126,10 +131,12 @@ def show_menu(): # Only Print Main Menu #
     print("=" * 43)
 
 
-def winner_report(vendors): # 3 . Print the best Vendor #
+def winner_report(vendors):  # 3 . Print the best Vendor #
     score, vendor = find_best_vendor(vendors)
     if not vendor:
-        print("\n⚠️ No qualified vendors found (either list is empty or all failed technical screening).")
+        print(
+            "\n⚠️ No qualified vendors found (either list is empty or all failed technical screening)."
+        )
         return
     print("=" * 50)
     print("🏆 BEST VENDOR")
@@ -138,7 +145,7 @@ def winner_report(vendors): # 3 . Print the best Vendor #
     print("=" * 50)
 
 
-def delete_vendor(vendors): # 5 . To delete vendor #
+def delete_vendor(vendors):  # 5 . To delete vendor #
     del_input = input("\n🗑️  Name the vendor to delete: ").strip().lower()
     if del_input not in vendors:
         print(f"❌ Error: Vendor '{del_input}' not found!")
@@ -147,7 +154,7 @@ def delete_vendor(vendors): # 5 . To delete vendor #
     print(f"✅ Success: Supplier '{del_input.title()}' removed successfully.")
 
 
-def get_choice(): # # Validate menu choice from user
+def get_choice():  # # Validate menu choice from user
     """Ask the user for their choice and return number from 1 and 5."""
     while True:
         try:

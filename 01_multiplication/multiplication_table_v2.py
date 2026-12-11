@@ -42,7 +42,9 @@ def start_quiz(number, questions_count=5):
             score += 1
         else:
             print(f"❌ Wrong! The correct answer is {correct_answer}")
-            mistakes.append(f"{multiplier} x {number} = {correct_answer} (Your answer: {user_answer})")
+            mistakes.append(
+                f"{multiplier} x {number} = {correct_answer} (Your answer: {user_answer})"
+            )
 
     print(f"\n🎯 Final Score: {score}/{questions_count}")
     if mistakes:

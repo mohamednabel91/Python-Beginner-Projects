@@ -7,8 +7,9 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+
 def show_menu():
-    """ Displays the list of options to the user. """
+    """Displays the list of options to the user."""
     print("\n" + "📋 " + "=" * 38)
     print(" 1. ➕ Add Supplier")
     print(" 2. 👁️  View Suppliers")
@@ -69,10 +70,14 @@ def view_suppliers(suppliers):
     print("\n" + "📦 " + "=" * 38)
     print("         SUPPLIERS LIST SUMMARY")
     print("=" * 41)
-    print(f"🏢 Total Suppliers: {count_suppliers(suppliers)}")   # ← استخدمنا الدالة الجديدة
+    print(
+        f"🏢 Total Suppliers: {count_suppliers(suppliers)}"
+    )  # ← استخدمنا الدالة الجديدة
     print("-" * 41)
     for i, (name, info) in enumerate(suppliers.items(), start=1):
-        print(f"  {i}. 🏢 {name.title()} | {info['status'].title()} | {info['category'].title()}")
+        print(
+            f"  {i}. 🏢 {name.title()} | {info['status'].title()} | {info['category'].title()}"
+        )
     print("=" * 41)
 
 
@@ -82,7 +87,9 @@ def search_supplier(suppliers):
     found = False
     for name, info in suppliers.items():
         if term in name:
-            print(f"✅ Found: {name.title()} | Category: {info['category'].title()} | Status: {info['status'].title()}")
+            print(
+                f"✅ Found: {name.title()} | Category: {info['category'].title()} | Status: {info['status'].title()}"
+            )
             found = True
     if not found:
         print(f"❌ Not Found: No supplier matching '{term}'.")
@@ -114,7 +121,7 @@ def main():
     users = {"nabel": "1234", "admin": "0000"}
     suppliers = {
         "kgl": {"category": "logistics", "status": "Approved"},
-        "agility": {"category": "freight", "status": "Conditional"}
+        "agility": {"category": "freight", "status": "Conditional"},
     }
 
     print("\n" + "🚀 " + "=" * 46 + " 🚀")
@@ -141,8 +148,10 @@ def main():
             print("\n👋 Thank you for using Supplier List Manager. See you soon!")
             break
 
+
 def count_suppliers(suppliers):
     return len(suppliers)
+
 
 if __name__ == "__main__":
     main()

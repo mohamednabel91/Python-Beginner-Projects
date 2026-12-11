@@ -66,7 +66,9 @@ while True:
         remove_supplier = input("\n🗑️  Name the supplier to delete: ").lower().strip()
         if remove_supplier in suppliers_list:
             suppliers_list.remove(remove_supplier)
-            print(f"✅ Success: Supplier '{remove_supplier.title()}' removed successfully.")
+            print(
+                f"✅ Success: Supplier '{remove_supplier.title()}' removed successfully."
+            )
         else:
             print(f"❌ Error: Supplier '{remove_supplier}' not found!")
 

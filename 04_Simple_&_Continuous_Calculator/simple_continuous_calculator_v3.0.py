@@ -9,7 +9,6 @@
 
 
 class Calculator:
-    
     def __init__(self):
         self.history = []
         self.operations = {
@@ -38,7 +37,7 @@ class Calculator:
         return num1 % num2
 
     def power(self, num1, num2):
-        return num1 ** num2
+        return num1**num2
 
     # --- Valid ---
     def get_valid_float(self, prompt):
@@ -94,10 +93,14 @@ class Calculator:
                 print("=" * 50)
 
                 while True:
-                    choice = input(
-                        f"Type 'y' to continue with {total}, 'n' for new calculation, "
-                        "'h' for history, or 'q' to quit: "
-                    ).lower().strip()
+                    choice = (
+                        input(
+                            f"Type 'y' to continue with {total}, 'n' for new calculation, "
+                            "'h' for history, or 'q' to quit: "
+                        )
+                        .lower()
+                        .strip()
+                    )
 
                     if choice == "h":
                         self.show_history()
@@ -118,5 +121,5 @@ class Calculator:
 
 
 if __name__ == "__main__":
-    calc = Calculator()  
-    calc.run()           
+    calc = Calculator()
+    calc.run()

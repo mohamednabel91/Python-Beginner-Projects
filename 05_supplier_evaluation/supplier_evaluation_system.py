@@ -7,13 +7,16 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+
 def header():
     print("=" * 40)
     print("📋 Supplier Evaluation System")
     print("=" * 40)
 
+
 def calc_average(quality, delivery, price):
     return (quality * 0.4) + (delivery * 0.3) + (price * 0.3)
+
 
 def get_supp_status(score):
     if score >= 90:
@@ -23,6 +26,7 @@ def get_supp_status(score):
     else:
         return "Rejected"
 
+
 def get_supp_risk(score):
     if score >= 90:
         return "Low Risk"
@@ -30,6 +34,7 @@ def get_supp_risk(score):
         return "Medium Risk"
     else:
         return "High Risk"
+
 
 def ask_score(prompt):
     while True:
@@ -50,7 +55,7 @@ def generate_report(quality, delivery, price):
     avg_score = calc_average(quality, delivery, price)
     status = get_supp_status(avg_score)
     risk = get_supp_risk(avg_score)
-    
+
     # Print the coordination report
     print("\n")
     header()
@@ -63,6 +68,7 @@ def generate_report(quality, delivery, price):
     print(f"Status          : {status}")
     print(f"Risk Level      : {risk}")
     print("=" * 50)
+
 
 # ==========================================
 # Main Program

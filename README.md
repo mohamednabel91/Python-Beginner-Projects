@@ -15,7 +15,7 @@ This repository focuses on practical problem-solving, real-world supply chain sc
 A dedicated series of debugging challenges focused on inspecting buggy code, identifying logic errors, analyzing scope behaviors, and refactoring for production-ready efficiency
 
 * Set 1 (debugging_exercises_01.py & debugging_exercises_02.py): Practical debugging challenges covering loop counters, infinite loop prevention, `while-else` control flows, `if-elif` conditional hierarchy order, scope initialization (`NameError`), arithmetic operator precedence, and missing `return` statements (`TypeError`)
-* Set 2 (debugging_exercises_03.py): 5 advanced functional challenges inspired by procurement & inventory logic—covering boundary conditions (`<=` vs `<`), pure functions vs scope modification, strict boolean evaluation (`and` vs `or`), default parameter ordering (`SyntaxError`), and defensive checks against division by zero (`ZeroDivisionError`)
+* Set 2 (debugging_exercises_03.py): 5 advanced functional challenges inspired by procurement & inventory logic, covering boundary conditions (`<=` vs `<`), pure functions vs scope modification, strict boolean evaluation (`and` vs `or`), default parameter ordering (`SyntaxError`), and defensive checks against division by zero (`ZeroDivisionError`)
 * Set 3 (debugging_exercises_04.py): Practical debugging & refactoring challenges covering logical operator selection (`and` vs `or`), variable scope/naming typos (`NameError`), defensive validation against `ZeroDivisionError`, and standard return-value modular structures
 * Set 4 (debugging_exercises_05.py): Intermediate debugging challenges reinforcing conditional logic, loop control, data structure manipulation, and clean function return patterns
 * Set 5 (dictionaries_supply_chain_training.py): Practical dictionary exercises covering CRUD operations, nested dictionaries, data filtering, aggregation logic, inventory management, fleet tracking, supplier evaluation, and procurement-focused business scenarios
@@ -27,7 +27,7 @@ A dedicated series of debugging challenges focused on inspecting buggy code, ide
 
 ### 1. Interactive Multiplication Table Generator
 
-(multiplication-table-python.py & multiplication_table_v2.py) — v2.0
+(multiplication-table-python.py & multiplication_table_v2.py) - v2.0
 
 An interactive multiplication trainer refactored from a basic loop script into a modular, dual-mode CLI application:
 
@@ -61,7 +61,7 @@ A simple guessing game that:
 
 ### 4. Simple & Continuous Calculator
 
-(simple_continuous_calculator.py, simple_continuous_calculator_v2.0.py, & simple_continuous_calculator_v3.0.py) — v3.0 (OOP)
+(simple_continuous_calculator.py, simple_continuous_calculator_v2.0.py, & simple_continuous_calculator_v3.0.py) - v3.0 (OOP)
 
 A CLI calculator showcasing progressive software architecture across three iterations:
 
@@ -84,7 +84,7 @@ A practical procurement-focused application that:
 
 ### 6. Inventory Tracker System 📦
 
-(`inv_tracker_system.py`) — v4.1 (Excel Edition)
+(`inv_tracker_system.py`) - v4.1 (Excel Edition)
 
 A warehouse and procurement inventory tracker that started as a single-item session script and grew, version by version, into a multi-SKU system that stores its data in Excel. The repo keeps only the latest version; earlier versions are in the Git history.
 
@@ -114,7 +114,7 @@ A warehouse and procurement inventory tracker that started as a single-item sess
 
 ### 7. Supplier List Manager 📦
 
-(supplier_list_manager.py) / (supplier_list_manager_v2.py) — v2.0 / (supplier_list_manager_v3.py) (v3.0)
+(supplier_list_manager.py) / (supplier_list_manager_v2.py) - v2.0 / (supplier_list_manager_v3.py) (v3.0)
 
 An interactive CLI procurement tool upgraded to a dictionary-based architecture to maintain and manage an active directory of approved suppliers:
 
@@ -126,7 +126,7 @@ An interactive CLI procurement tool upgraded to a dictionary-based architecture 
 
 ### 8. Vendor Evaluation Matrix 📊
 
-(vendor_evaluation_matrix_v2.py & vendor_evaluation_matrix_v3.py) — v3.0
+(vendor_evaluation_matrix_v2.py & vendor_evaluation_matrix_v3.py) - v3.0
 
 A modular procurement decision-support CLI application designed to evaluate and rank competing vendors using a two-stage technical and commercial scoring methodology with persistent storage:
 
@@ -215,5 +215,5 @@ This project is licensed under the [MIT License](LICENSE).
 **Mohamed Nabel**  
 *Procurement & Operations Professional | Python Automation*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-abdeldayem-b80174a5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/mohamed-nabel-abdeldayem-b80174a5)
 [![GitHub](https://img.shields.io/badge/GitHub-mohamednabel91-181717?style=flat&logo=github)](https://github.com/mohamednabel91)

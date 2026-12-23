@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Test supplier score input validation and the accepted score range."""
+
 import unittest
 from unittest.mock import patch
 

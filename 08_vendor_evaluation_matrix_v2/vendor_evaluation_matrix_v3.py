@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Screen and rank vendors using weighted scores and save records in JSON."""
+
 import json
 
 

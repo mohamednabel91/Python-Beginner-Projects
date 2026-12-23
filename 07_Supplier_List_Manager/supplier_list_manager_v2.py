@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Manage supplier records and their categories and statuses in a dictionary."""
+
 
 def login():
     attempts = 0

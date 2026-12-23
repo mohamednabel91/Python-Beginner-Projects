@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Add, view, search, and remove suppliers in an interactive list."""
+
 suppliers_list = []
 
 print("\n" + "🚀 " + "=" * 46 + " 🚀")

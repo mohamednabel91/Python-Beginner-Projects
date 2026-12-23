@@ -6,6 +6,9 @@
 # GitHub      : https://github.com/mohamednabel91
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
+
+"""Test guess validation, hints, winning, and attempt counting."""
+
 import os
 import sys
 import unittest

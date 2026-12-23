@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Screen vendors against a technical threshold and rank those that pass."""
+
 
 def add_new_vendor(vendors):  # 1 . Adding Vendors
     """Adding Vendor With Full Process."""

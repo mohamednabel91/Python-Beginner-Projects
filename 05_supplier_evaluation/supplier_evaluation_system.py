@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Score suppliers by quality, delivery, and price and report approval and risk."""
+
 
 def header():
     print("=" * 40)

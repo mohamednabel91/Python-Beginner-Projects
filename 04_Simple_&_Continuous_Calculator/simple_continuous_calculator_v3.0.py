@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Use a calculator class to manage operations, input validation, and history."""
+
 
 class Calculator:
     def __init__(self):

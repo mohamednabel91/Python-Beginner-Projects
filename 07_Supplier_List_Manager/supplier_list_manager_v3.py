@@ -1,13 +1,37 @@
 # =============================================================================
 # Project     : Supplier List Manager
 # File        : supplier_list_manager_v3.py
-# Description : Organizes supplier management and total supplier counts into reusable command-line functions.
+# Description : Manages supplier records from the command line, counts suppliers, and stores records in JSON.
 # Author      : Mohamed Nabel
 # GitHub      : https://github.com/mohamednabel91
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
-"""Manage supplier records and count all suppliers using reusable command-line functions."""
+"""Manage and count supplier records from the command line and save them in JSON."""
+
+import json
+from pathlib import Path
+
+JSON_FILE_PATH = Path(__file__).resolve().parent / "suppliers.json"
+
+
+def load_suppliers():
+    """Load suppliers from the JSON file."""
+    try:
+        with open(JSON_FILE_PATH, encoding="utf-8") as file:
+            return json.load(file).get("suppliers", {})
+    except FileNotFoundError:
+        return {}
+    except json.JSONDecodeError as err:
+        raise SystemExit(
+            f"Error: {JSON_FILE_PATH.name} is damaged. Fix it before running again."
+        ) from err
+
+
+def save_suppliers(suppliers):
+    """Save suppliers to the JSON file."""
+    with open(JSON_FILE_PATH, "w", encoding="utf-8") as file:
+        json.dump({"suppliers": suppliers}, file, indent=4, ensure_ascii=False)
 
 
 def show_menu():
@@ -61,6 +85,7 @@ def add_supplier(suppliers):
     category = input("\n♻️ Please enter supplier category: ").strip().lower()
     status = input("\n📌 Please enter supplier status: ").strip().title()
     suppliers[name] = {"category": category, "status": status}
+    save_suppliers(suppliers)
     print(f"✅ Success: Supplier '{name}' added successfully!")
 
 
@@ -84,7 +109,7 @@ def view_suppliers(suppliers):
 
 
 def search_supplier(suppliers):
-    """Search for a resource by name (partial search)."""
+    """Search for suppliers by full or partial name."""
     term = input("\n🔍 Enter Supplier Name to search: ").strip().lower()
     found = False
     for name, info in suppliers.items():
@@ -98,23 +123,25 @@ def search_supplier(suppliers):
 
 
 def update_supplier(suppliers):
-    """An existing resource state occurs."""
+    """Update the status of an existing supplier."""
     name = input("\n📋 Name the supplier to update: ").strip().lower()
     if name not in suppliers:
         print(f"❌ Error: Supplier '{name}' not found!")
         return
     new_status = input("New Status For the supplier: ").strip().title()
     suppliers[name]["status"] = new_status
+    save_suppliers(suppliers)
     print(f"✅ Success: '{name.title()}' status updated to '{new_status}'.")
 
 
 def delete_supplier(suppliers):
-    """Delete an existing resource."""
+    """Delete an existing supplier."""
     name = input("\n🗑️  Name the supplier to delete: ").strip().lower()
     if name not in suppliers:
         print(f"❌ Error: Supplier '{name}' not found!")
         return
     del suppliers[name]
+    save_suppliers(suppliers)
     print(f"✅ Success: Supplier '{name.title()}' removed successfully.")
 
 
@@ -122,10 +149,7 @@ def main():
     """The program's main entry point."""
     # These login credentials are for practice only.
     users = {"demo": "1234", "admin": "0000"}
-    suppliers = {
-        "example supplier a": {"category": "logistics", "status": "Approved"},
-        "example supplier b": {"category": "freight", "status": "Conditional"},
-    }
+    suppliers = load_suppliers()
 
     print("\n" + "🚀 " + "=" * 46 + " 🚀")
     print("    🏢 WELCOME TO SUPPLIER LIST MANAGER SYSTEM 🏢")
@@ -153,6 +177,7 @@ def main():
 
 
 def count_suppliers(suppliers):
+    """Return the total number of suppliers."""
     return len(suppliers)
 
 

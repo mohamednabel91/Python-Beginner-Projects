@@ -32,3 +32,6 @@ env/
 # Files the Inventory Tracker creates when it runs
 inventory_master*.xlsx
 reorder_report_*.xlsx
+
+# File the Vendor Evaluation Matrix creates when it runs
+/08_vendor_evaluation_matrix_v2/vendors.json

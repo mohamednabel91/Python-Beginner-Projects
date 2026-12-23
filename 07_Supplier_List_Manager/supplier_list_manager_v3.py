@@ -1,13 +1,13 @@
 # =============================================================================
 # Project     : Supplier List Manager
 # File        : supplier_list_manager_v3.py
-# Description : Organizes supplier record management and status counts into reusable command-line functions.
+# Description : Organizes supplier management and total supplier counts into reusable command-line functions.
 # Author      : Mohamed Nabel
 # GitHub      : https://github.com/mohamednabel91
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
-"""Manage and count supplier records using reusable command-line functions."""
+"""Manage supplier records and count all suppliers using reusable command-line functions."""
 
 
 def show_menu():
@@ -74,7 +74,7 @@ def view_suppliers(suppliers):
     print("=" * 41)
     print(
         f"🏢 Total Suppliers: {count_suppliers(suppliers)}"
-    )  # ← استخدمنا الدالة الجديدة
+    )  # Use the supplier count function.
     print("-" * 41)
     for i, (name, info) in enumerate(suppliers.items(), start=1):
         print(
@@ -120,10 +120,11 @@ def delete_supplier(suppliers):
 
 def main():
     """The program's main entry point."""
-    users = {"nabel": "1234", "admin": "0000"}
+    # These login credentials are for practice only.
+    users = {"demo": "1234", "admin": "0000"}
     suppliers = {
-        "kgl": {"category": "logistics", "status": "Approved"},
-        "agility": {"category": "freight", "status": "Conditional"},
+        "example supplier a": {"category": "logistics", "status": "Approved"},
+        "example supplier b": {"category": "freight", "status": "Conditional"},
     }
 
     print("\n" + "🚀 " + "=" * 46 + " 🚀")

@@ -1,13 +1,13 @@
 # =============================================================================
 # Project     : Supplier List Manager
 # File        : supplier_list_manager_v2.py
-# Description : Uses dictionaries to add, view, search, update, and remove supplier records.
+# Description : Manages supplier records in a dictionary with a simple login exercise.
 # Author      : Mohamed Nabel
 # GitHub      : https://github.com/mohamednabel91
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
-"""Manage supplier records and their categories and statuses in a dictionary."""
+"""Manage supplier records in a dictionary with a simple login exercise."""
 
 
 def login():
@@ -25,11 +25,12 @@ def login():
 
 
 suppliers = {
-    "kgl": {"category": "Logistics", "status": "Approved"},
-    "agility": {"category": "Freight", "status": "Conditional"},
+    "example supplier a": {"category": "Logistics", "status": "Approved"},
+    "example supplier b": {"category": "Freight", "status": "Conditional"},
 }
 
-users = {"nabel": "1234", "admin": "0000"}
+# These login credentials are for practice only.
+users = {"demo": "1234", "admin": "0000"}
 
 if not login():
     exit()

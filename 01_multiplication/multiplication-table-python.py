@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Generate a multiplication table for a number entered by the user."""
+
 # First multiplication table
 number = int(input("Enter a number: "))
 

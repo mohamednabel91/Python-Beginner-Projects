@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Run a number guessing game with hints, an attempt limit, and a restart option."""
+
 import random
 
 

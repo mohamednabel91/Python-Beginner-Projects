@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Generate customizable multiplication tables and run quizzes with score tracking."""
+
 import random
 
 

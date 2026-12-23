@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml)
 
+**Repository release v1.0.0**
+
 A structured collection of beginner-friendly Python projects and debugging exercises created while mastering Python fundamentals, logic design, and clean coding standards.
 
 This repository focuses on practical problem-solving, real-world supply chain scenarios, data handling, modular function design, and hands-on code reviews.
@@ -40,12 +42,13 @@ An interactive multiplication trainer refactored from a basic loop script into a
 
 A simple countdown timer that:
 
-* Takes a number from the user
-* Counts down to zero
+* Takes a positive integer from the user and rejects text, zero, and negative input
+* Counts down to zero, waiting one second between counts
 * Displays a completion message
 * Allows the user to start another countdown
 * Exits when requested
-* Rejects text, zero, and negative input, and waits one second between counts; covered by `test_countdown.py`
+
+Covered by `test_countdown.py`.
 
 ### 3. Number Guessing Game
 
@@ -53,8 +56,7 @@ A simple guessing game that:
 
 * Generates a random number between 1 and 100
 * Gives hints when the guess is too high or too low
-* Tracks the number of attempts
-* Limits the player to 10 attempts
+* Tracks the number of attempts and limits the player to 10
 * Allows the player to restart the game
 * Displays a Game Over message when attempts run out
 * Uses `ask_guess`, `check_guess`, and `main`; invalid input does not use an attempt. Covered by `test_number_guessing.py`
@@ -73,8 +75,7 @@ A CLI calculator showcasing progressive software architecture across three itera
 
 A practical procurement-focused application that:
 
-* Evaluates supplier performance using weighted scoring (Quality: 40%, Delivery: 30%, Price: 30%)
-* Calculates total weighted average score dynamically
+* Calculates a weighted supplier performance score (Quality: 40%, Delivery: 30%, Price: 30%)
 * Automatically assigns Supplier Status (*Approved*, *Conditional*, *Rejected*)
 * Assesses Supplier Risk Level (*Low Risk*, *Medium Risk*, *High Risk*)
 * Features modular Python functions for clean code architecture
@@ -119,10 +120,11 @@ A warehouse and procurement inventory tracker that started as a single-item sess
 An interactive CLI procurement tool upgraded to a dictionary-based architecture to maintain and manage an active directory of approved suppliers:
 
 * **User Authentication Gate:** Secured with a login system (`login()`) enforcing a 3-attempt lockout limit before granting system access.
-* **Dictionary-Based CRUD Management:** Stores supplier records with nested attributes (`category` and `status`), supporting adding, viewing, updating status, and deleting suppliers.
+* **Dictionary-Based CRUD Management:** Stores supplier records in memory with nested attributes (`category` and `status`), supporting adding, viewing, updating status, and deleting suppliers.
 * **Partial-Match Smart Search:** Allows searching suppliers using partial keywords rather than exact full-name matches.
 * **Duplicate Prevention & Validation:** Protects against duplicate entries and empty inputs with defensive exception handling (`try...except ValueError`).
-* ** Full architectural refactoring into modular, single-responsibility functions (`main`, `show_menu`, `get_choice`, `add_supplier`, `view_suppliers`, `search_supplier`, `update_supplier`, `delete_supplier`) with comprehensive docstrings and `enumerate` formatting.
+* **Supplier Statistics:** Displays the total number of suppliers in the list summary using `count_suppliers`.
+* **Modular Architecture:** Refactored into single-responsibility functions (`main`, `show_menu`, `get_choice`, `add_supplier`, `view_suppliers`, `search_supplier`, `update_supplier`, `delete_supplier`) with docstrings and `enumerate` formatting.
 
 ### 8. Vendor Evaluation Matrix 📊
 
@@ -130,13 +132,23 @@ An interactive CLI procurement tool upgraded to a dictionary-based architecture 
 
 A modular procurement decision-support CLI application designed to evaluate and rank competing vendors using a two-stage technical and commercial scoring methodology with persistent storage:
 
-* **Two-Stage Evaluation Gate:** Screens vendors first through a mandatory Technical Pass/Fail threshold (`score >= 70` to pass), automatically disqualifying technically non-compliant bids from commercial ranking.
-* **Technical Qualification Engine:** Automatically classifies vendors as *Passed* or *Rejected* based on the mandatory technical threshold (`>= 70`), simulating real RFQ technical evaluation workflows.
+* **Technical Qualification Gate:** Classifies vendors as *Passed* or *Rejected* using the mandatory technical threshold (`score >= 70` to pass), excluding rejected vendors from commercial ranking.
 * **Weighted Commercial Scoring:** Calculates overall commercial performance dynamically using procurement weights (**Price: 40%**, **Quality: 35%**, **Delivery: 25%**).
 * **Winner Selection Engine (`find_best_vendor`):** Iterates through qualified vendors and returns a tuple `(best_score, best_vendor)` to generate a formatted Best Vendor Award Report.
 * **Zero-Score Selection (`v3.0`):** Selects a qualified vendor even when the weighted score is zero; covered by `test_vendor_matrix.py`.
 * **JSON Data Persistence (`v3.0`):** Automatically saves and loads vendor evaluation records using a local `vendors.json` file (`json.load` / `json.dump`) so data persists across sessions.
 * **Defensive Input & Edge-Case Protection:** Enforces strict `0–100` score boundaries, prevents duplicate vendor entries, handles `ValueError` and `FileNotFoundError` exceptions, and safely manages empty or unqualified vendor lists.
+
+---
+
+## What's New in v1.0.0
+
+This release brings the project documentation up to date and makes the collection easier to use.
+
+* All 18 Python files outside the debugging exercises follow the standard file header and module docstring format.
+* Installation and usage instructions cover virtual environment setup, dependencies, project execution, and development checks. The Tech Stack section lists the tools used.
+* Supplier List Manager now documents its supplier count and in-memory storage. The roadmap reflects JSON persistence in Vendor Evaluation Matrix.
+* Repeated feature and concept descriptions have been consolidated, and Markdown formatting has been corrected.
 
 ---
 
@@ -147,23 +159,55 @@ Through these projects, I practiced:
 * Variables & Primitive Data Types.
 * Python Lists & Dynamic Sequences (`append()`, `remove()`, `len()`, `zip()`, `enumerate()`)
 * Python Dictionaries, Nested Dictionary Structures & CRUD Operations
-* User Input Handling & String Sanitization (`strip()`, `lower()`, `title()`)
+* User Input Handling, String Sanitization & ID Padding (`strip()`, `lower()`, `title()`, `zfill()`)
 * Print Formatting, Decimal Precision Formatting (`:.3f`, `:.2f`), & F-strings
 * Modular Code Architecture with Pure Functions & `return` Statements
 * Weighted Average & Mathematical Calculation Logic
 * Dynamic KPI Calculations (Warehouse Occupancy Rate %, Valuation Reports)
-* Random Module & Logic Control
+* Random Number Generation (`random.randint`)
 * Control Flow (`if` / `elif` / `else`) & Logical Operators (`and`, `or`, `not`)
 * Iteration Controls (`while` Loops, `for` Loops, `break`, `continue`)
-* Defensive Programming, Stock Boundary Validation, & Duplicate Prevention
-* Audit Log Trail Management using String Accumulation (`+=`)
-* Defensive Exception Handling (`try...except ValueError`) & Zero-Division Risk Prevention
-* Business Rule Implementation, Technical Qualification Logic, & Weighted Vendor Evaluation Models
-* Decision-Making Algorithms
+* Defensive Programming & Exception Handling (`try...except ValueError`), Stock Boundary Validation, Duplicate Prevention & Zero-Division Risk Prevention
+* Business Rule Implementation, Technical Qualification & Decision-Making Algorithms
 * File Handling & JSON Data Persistence (`with open()`, `json.load()`, `json.dump()`, `FileNotFoundError` handling)
-* Timestamped Audit Trails & Date Formatting (`datetime.now().strftime()`)
-* User Input Handling, String Sanitization & ID Padding (`strip()`, `lower()`, `title()`, `zfill()`)
+* Audit Trails, String Accumulation (`+=`) & Timestamp Formatting (`datetime.now().strftime()`)
 * Object-Oriented Programming (OOP) Fundamentals (`class`, `__init__`, `self`, instance vs. class attributes, `__repr__`, encapsulation guards, `to_dict()` JSON serialization) & Dictionary Dispatch Patterns
+
+---
+
+## Installation / Usage
+
+### Requirements
+
+* Python 3.10 or newer
+* `openpyxl` (3.1 or newer), the only runtime dependency, used by Inventory Tracker to work with Excel files
+* `requirements-dev.txt` for the optional development tools (pytest and Ruff), including the runtime dependency
+
+Open PowerShell in the repository root. Create a virtual environment, install the runtime dependency, and run the multiplication table project. Exit the project before continuing with the development tools and tests.
+
+```powershell
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe .\01_multiplication\multiplication_table_v2.py
+
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m ruff check .
+.\.venv\Scripts\python.exe -m ruff format --check .
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+Each numbered project folder contains scripts that can be run individually. To use Vendor Evaluation Matrix with the included `vendors.json` file, run it from its project folder because it loads and saves the file in the current working directory.
+
+---
+
+## Tech Stack
+
+| Technology | Purpose |
+| --- | --- |
+| Python | Core language for CLI projects and debugging exercises |
+| openpyxl | Excel storage and formatted inventory reports |
+| pytest | Automated testing |
+| Ruff | Linting and code formatting |
 
 ---
 
@@ -186,8 +230,8 @@ The objective is not only learning Python syntax but also developing problem-sol
 ### 🚀 Future Roadmap
 
 * 🔐 User Authentication & Login System ✅
-* 📊 Vendor Evaluation Matrix ✅
-* 📁 File-Based Supplier Management System (CSV / JSON) ✅
+* 📊 Vendor Evaluation Matrix with JSON Data Persistence ✅
+* 📁 File-Based Supplier List Manager (CSV / JSON)
 * 🏗️ Object-Oriented Programming (OOP) ✅
 * 📈 Procurement KPI Dashboard
 * 🐼 Data Analysis with Pandas
@@ -201,6 +245,12 @@ The objective is not only learning Python syntax but also developing problem-sol
 * 📊 Supply Chain & Procurement-Focused Scenarios.
 * 📊 Progressive Refactoring & Code Review Practice.
 * 📊 Dictionary-Based, OOP & JSON-Persistent Business Applications.
+
+---
+
+## Version History
+
+* **v1.0.0:** Standardized Python file documentation and completed the README. All 18 automated tests pass.
 
 ---
 

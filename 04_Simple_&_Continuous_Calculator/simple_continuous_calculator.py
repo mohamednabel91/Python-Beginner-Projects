@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Run a continuous calculator with basic arithmetic and division guards."""
+
 import sys
 
 print("=" * 50)

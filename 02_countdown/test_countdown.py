@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Test countdown timing, input validation, and restarting or exiting."""
+
 import unittest
 from io import StringIO
 from unittest.mock import patch

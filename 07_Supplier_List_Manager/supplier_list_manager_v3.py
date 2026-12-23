@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Manage and count supplier records using reusable command-line functions."""
+
 
 def show_menu():
     """Displays the list of options to the user."""

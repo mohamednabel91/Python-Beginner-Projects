@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Count down from a number entered by the user and offer to restart."""
+
 import time
 
 

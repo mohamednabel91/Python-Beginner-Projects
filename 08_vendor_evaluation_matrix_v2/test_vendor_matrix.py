@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Test best vendor selection using technical qualification and weighted scores."""
+
 import unittest
 
 from vendor_evaluation_matrix_v3 import find_best_vendor

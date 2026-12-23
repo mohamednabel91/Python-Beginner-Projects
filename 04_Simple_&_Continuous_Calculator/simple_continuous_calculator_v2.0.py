@@ -7,6 +7,8 @@
 # Copyright   : (c) 2026 Mohamed Nabel
 # =============================================================================
 
+"""Run a calculator with dictionary-based operations, input validation, and history."""
+
 
 def add(num1, num2):
     return num1 + num2

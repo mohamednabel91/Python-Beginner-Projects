@@ -127,7 +127,7 @@ def find_priciest(inv):
 # ------------------------------------------------------------------------------
 # Challenge 6: Case-Insensitive Search (String Method Bug)
 # ------------------------------------------------------------------------------
-suppliers = ["Al-Ghanim Trading", "Kuwait Oil Supply", "Gulf Industrial"]
+suppliers = ["Supplier C", "Supplier P", "Supplier Q"]
 
 # ❌ Buggy Code:
 # def search_supplier(query):

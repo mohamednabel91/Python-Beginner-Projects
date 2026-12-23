@@ -138,7 +138,7 @@ suppliers = {
     "ABC": {"score": 88, "approved": True},
     "XYZ": {"score": 95, "approved": False},
     "MNO": {"score": 92, "approved": True},
-    "KGL": {"score": 97, "approved": True}
+    "Supplier A": {"score": 97, "approved": True}
 }
 
 approved_suppliers = []
@@ -177,7 +177,7 @@ vendors = {
     "ABC": {"price": 1000, "approved": True},
     "XYZ": {"price": 900, "approved": False},
     "MNO": {"price": 1200, "approved": True},
-    "KGL": {"price": 950, "approved": True}
+    "Supplier A": {"price": 950, "approved": True}
 }
 
 lowest_price = 1000000
@@ -234,7 +234,7 @@ suppliers = {
     "ABC": {"score": 88, "approved": True},
     "XYZ": {"score": 95, "approved": False},
     "MNO": {"score": 92, "approved": True},
-    "KGL": {"score": 97, "approved": True}
+    "Supplier A": {"score": 97, "approved": True}
 }
 
 best_supplier = ""
@@ -309,8 +309,8 @@ vendors = {
     "ABC": {"price": 1200, "delivery": 5, "approved": True},
     "XYZ": {"price": 900, "delivery": 15, "approved": True},
     "MNO": {"price": 1100, "delivery": 4, "approved": False},
-    "KGL": {"price": 1000, "delivery": 6, "approved": True},
-    "SSC": {"price": 1050, "delivery": 3, "approved": True}
+    "Supplier A": {"price": 1000, "delivery": 6, "approved": True},
+    "Supplier J": {"price": 1050, "delivery": 3, "approved": True}
 }
 
 lowest_price = 100000

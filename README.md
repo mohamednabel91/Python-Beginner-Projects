@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml)
 
-**Repository release v1.0.1**
+**Repository release v1.0.2**
 
 I built this collection of beginner Python projects and debugging exercises to practice Python fundamentals, problem-solving, and clean code.
 
@@ -141,6 +141,15 @@ A modular procurement decision-support CLI application designed to evaluate and 
 
 ---
 
+## What's New in v1.0.2
+
+This release updates the sample data and login roadmap wording.
+
+* Five debugging exercise files use consistent generic supplier names and a generic item name (Blade Fuse).
+* The login roadmap entry describes the exercise as practice with demo credentials.
+
+---
+
 ## What's New in v1.0.1
 
 This release improves the documentation and practice data across the collection.
@@ -239,7 +248,7 @@ The objective is not only learning Python syntax but also developing problem-sol
 
 ### 🚀 Future Roadmap
 
-* 🔐 User Authentication & Login System ✅
+* 🔐 Login Practice (demo credentials) ✅
 * 📊 Vendor Evaluation Matrix with JSON Data Persistence ✅
 * 📁 File-Based Supplier List Manager (CSV / JSON)
 * 🏗️ Object-Oriented Programming (OOP) ✅
@@ -260,6 +269,7 @@ The objective is not only learning Python syntax but also developing problem-sol
 
 ## Version History
 
+* **v1.0.2:** Replaced sample company and brand names in debugging exercises with generic names and clarified the login roadmap.
 * **v1.0.1:** Corrected Supplier List Manager documentation and practice data, excluded generated vendor data, and clarified the README.
 * **v1.0.0:** Standardized Python file documentation and completed the README. All 18 automated tests pass.
 

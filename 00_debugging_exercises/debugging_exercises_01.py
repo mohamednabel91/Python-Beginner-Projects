@@ -92,13 +92,13 @@ print(f"Order 1 Total: ${order1}\n")
 # ================================================
 print("--- Challenge 5: Suppliers List Scope ---")
 
-suppliers = ["Eaton", "Hyva", "Bussmann"]
+suppliers = ["Supplier L", "Supplier M", "Supplier N"]
 
 # Fixed Code:
 def add_supplier(new_supplier):
     suppliers.append(new_supplier)  # Modifies global list directly in memory
 
-add_supplier("Loctite")
+add_supplier("Supplier O")
 print("Supplier added successfully!")
 print("Updated Suppliers List:", suppliers, "\n")
 

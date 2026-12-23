@@ -105,9 +105,9 @@ print(f"Total Fleet Cost: {total_fleet_cost} KD")
 # ==============================================================================
 print("\n--- 7. Import Shipments & Customs Valuation ---")
 shipments = {
-    "SHP-101": {"supplier": "Siemens", "goods_value": 2000, "customs_fee": 150},
-    "SHP-102": {"supplier": "Hyva", "goods_value": 800, "customs_fee": 60},
-    "SHP-103": {"supplier": "Eaton", "goods_value": 1500, "customs_fee": 120}
+    "SHP-101": {"supplier": "Supplier K", "goods_value": 2000, "customs_fee": 150},
+    "SHP-102": {"supplier": "Supplier M", "goods_value": 800, "customs_fee": 60},
+    "SHP-103": {"supplier": "Supplier L", "goods_value": 1500, "customs_fee": 120}
 }
 
 total_import_cost = 0
@@ -127,9 +127,9 @@ print(f"Total Import Cost = {total_import_cost} KD")
 # ==============================================================================
 print("\n--- 8. Vendor Quotes Discount & Delivery Analysis ---")
 quotes = {
-    "Q-10": {"vendor": "Al-Ghanim", "price": 1000, "delivery_days": 5},
-    "Q-20": {"vendor": "KGL", "price": 1200, "delivery_days": 2},
-    "Q-30": {"vendor": "Agility", "price": 800, "delivery_days": 10}
+    "Q-10": {"vendor": "Supplier B", "price": 1000, "delivery_days": 5},
+    "Q-20": {"vendor": "Supplier A", "price": 1200, "delivery_days": 2},
+    "Q-30": {"vendor": "Supplier D", "price": 800, "delivery_days": 10}
 }
 
 total_after_discount = 0
@@ -156,9 +156,9 @@ print("=" * 50)
 # ==============================================================================
 print("\n--- 9. Top Rated Vendor Selection ---")
 vendors_rating = {
-    "V-1": {"name": "Al-Ghanim", "score": 88},
-    "V-2": {"name": "KGL", "score": 95},
-    "V-3": {"name": "Agility", "score": 82}
+    "V-1": {"name": "Supplier B", "score": 88},
+    "V-2": {"name": "Supplier A", "score": 95},
+    "V-3": {"name": "Supplier D", "score": 82}
 }
 
 highest_score = 0
@@ -177,10 +177,10 @@ print(f"🏆 Winner: {best_vendor} with Score {highest_score}")
 # ==============================================================================
 print("\n--- 10. Conditional Bid & Contractor Selection ---")
 quotes_sla = {
-    "Q-10": {"vendor": "Al-Ghanim", "price": 900.0, "delivery_days": 5},
-    "Q-20": {"vendor": "KGL", "price": 1080.0, "delivery_days": 2},
-    "Q-30": {"vendor": "Agility", "price": 720.0, "delivery_days": 10},
-    "Q-40": {"vendor": "Boodai", "price": 850.0, "delivery_days": 4}
+    "Q-10": {"vendor": "Supplier B", "price": 900.0, "delivery_days": 5},
+    "Q-20": {"vendor": "Supplier A", "price": 1080.0, "delivery_days": 2},
+    "Q-30": {"vendor": "Supplier D", "price": 720.0, "delivery_days": 10},
+    "Q-40": {"vendor": "Supplier E", "price": 850.0, "delivery_days": 4}
 }
 
 lowest_price = 999999
@@ -196,10 +196,10 @@ for qot, info in quotes_sla.items():
 print(f"🏆 SLA Winner: {best_sla_vendor} ({best_days} days) at {lowest_price} KWD")
 
 contractors = {
-    "C-1": {"name": "Al-Mulla", "score": 95, "certified": False},
-    "C-2": {"name": "Kharafi", "score": 88, "certified": True},
-    "C-3": {"name": "Galfar", "score": 92, "certified": True},
-    "C-4": {"name": "NBTC", "score": 80, "certified": False}
+    "C-1": {"name": "Supplier F", "score": 95, "certified": False},
+    "C-2": {"name": "Supplier G", "score": 88, "certified": True},
+    "C-3": {"name": "Supplier H", "score": 92, "certified": True},
+    "C-4": {"name": "Supplier I", "score": 80, "certified": False}
 }
 
 highest_cert_score = 0

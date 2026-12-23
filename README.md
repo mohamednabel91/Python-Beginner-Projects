@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml)
 
-**Repository release v1.0.2**
+**Repository release v1.1.0**
 
 I built this collection of beginner Python projects and debugging exercises to practice Python fundamentals, problem-solving, and clean code.
 
@@ -120,7 +120,8 @@ A warehouse and procurement inventory tracker that started as a single-item sess
 An interactive CLI procurement tool upgraded to a dictionary-based architecture to maintain and manage an active directory of approved suppliers:
 
 * **Login Practice (v2.0 and v3.0):** Includes a simple login (`login()`) with demo credentials for practice. The program denies access after three failed attempts.
-* **Dictionary-Based CRUD Management:** Stores supplier records in memory with nested attributes (`category` and `status`), supporting adding, viewing, updating status, and deleting suppliers.
+* **Dictionary-Based CRUD Management:** Stores supplier records with nested attributes (`category` and `status`), supporting adding, viewing, updating status, and deleting suppliers. v2.0 keeps records in memory only.
+* **JSON Data Persistence (v3.0):** Loads suppliers from `suppliers.json` at startup (`load_suppliers`) and saves after every add, update, or delete (`save_suppliers`). If the file is damaged, the program stops with a message and leaves the file unchanged. Covered by `test_supplier_list_manager.py`.
 * **Partial-Match Smart Search:** Allows searching suppliers using partial keywords rather than exact full-name matches.
 * **Duplicate Prevention & Validation:** Protects against duplicate entries and empty inputs with defensive exception handling (`try...except ValueError`).
 * **Supplier Statistics (v3.0):** Displays the total number of suppliers in the list summary using `count_suppliers`.
@@ -138,6 +139,17 @@ A modular procurement decision-support CLI application designed to evaluate and 
 * **Zero-Score Selection (`v3.0`):** Selects a qualified vendor even when the weighted score is zero; covered by `test_vendor_matrix.py`.
 * **JSON Data Persistence (`v3.0`):** Automatically saves and loads vendor evaluation records using a local `vendors.json` file (`json.load` / `json.dump`) so data persists across sessions.
 * **Defensive Input & Edge-Case Protection:** Enforces strict `0–100` score boundaries, prevents duplicate vendor entries, handles `ValueError` and `FileNotFoundError` exceptions, and safely manages empty or unqualified vendor lists.
+
+---
+
+## What's New in v1.1.0
+
+This release adds saved data to Supplier List Manager v3.0.
+
+* Supplier records are saved to `suppliers.json` and loaded the next time the program starts.
+* The program now starts with an empty supplier list instead of two sample suppliers.
+* New automated tests cover saving, loading, and missing or damaged files.
+* The generated `suppliers.json` file is excluded by `.gitignore`.
 
 ---
 
@@ -217,6 +229,8 @@ py -3 -m venv .venv
 
 Each numbered project folder contains scripts that can be run individually. Run Vendor Evaluation Matrix v3.0 from its project folder because it loads and saves `vendors.json` in the current working directory. On the first run, the program starts with an empty vendor list if the file does not exist and creates the file when it first saves vendor records. This generated file is not committed to the repository.
 
+Supplier List Manager v3.0 can be run from any folder because it keeps `suppliers.json` next to the script. It starts with an empty supplier list and creates the file when you add the first supplier. This file is not committed either.
+
 ---
 
 ## Tech Stack
@@ -250,7 +264,7 @@ The objective is not only learning Python syntax but also developing problem-sol
 
 * 🔐 Login Practice (demo credentials) ✅
 * 📊 Vendor Evaluation Matrix with JSON Data Persistence ✅
-* 📁 File-Based Supplier List Manager (CSV / JSON)
+* 📁 File-Based Supplier List Manager (JSON) ✅
 * 🏗️ Object-Oriented Programming (OOP) ✅
 * 📈 Procurement KPI Dashboard
 * 🐼 Data Analysis with Pandas
@@ -269,6 +283,7 @@ The objective is not only learning Python syntax but also developing problem-sol
 
 ## Version History
 
+* **v1.1.0:** Added JSON storage and automated tests to Supplier List Manager v3.0.
 * **v1.0.2:** Replaced sample company and brand names in debugging exercises with generic names and clarified the login roadmap.
 * **v1.0.1:** Corrected Supplier List Manager documentation and practice data, excluded generated vendor data, and clarified the README.
 * **v1.0.0:** Standardized Python file documentation and completed the README. All 18 automated tests pass.

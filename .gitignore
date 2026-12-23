@@ -35,3 +35,6 @@ reorder_report_*.xlsx
 
 # File the Vendor Evaluation Matrix creates when it runs
 /08_vendor_evaluation_matrix_v2/vendors.json
+
+# File the Supplier List Manager creates when it runs
+/07_Supplier_List_Manager/suppliers.json

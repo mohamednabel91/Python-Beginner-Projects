@@ -2,11 +2,11 @@
 
 [![tests](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml/badge.svg)](https://github.com/mohamednabel91/Python-Beginner-Projects/actions/workflows/tests.yml)
 
-**Repository release v1.0.0**
+**Repository release v1.0.1**
 
-A structured collection of beginner-friendly Python projects and debugging exercises created while mastering Python fundamentals, logic design, and clean coding standards.
+I built this collection of beginner Python projects and debugging exercises to practice Python fundamentals, problem-solving, and clean code.
 
-This repository focuses on practical problem-solving, real-world supply chain scenarios, data handling, modular function design, and hands-on code reviews.
+I use supply chain and procurement scenarios to practice working with data, writing modular functions, and reviewing code.
 
 ---
 
@@ -67,9 +67,9 @@ A simple guessing game that:
 
 A CLI calculator showcasing progressive software architecture across three iterations:
 
-**v1.0 (Procedural):** Core arithmetic functions with continuous calculation loops and basic zero-division checks
-**v2.0 (Modular & Dictionary Dispatch):** Refactored with `OPERATIONS` dictionary mapping, session calculation history (`show_history`), and defensive input validation (`get_valid_float`, `get_valid_operation`)
-**v3.0 (Object-Oriented):** Encapsulates state (`self.history`, `self.operations`) and all calculation logic inside a clean, reusable `Calculator` class
+* **v1.0 (Procedural):** Core arithmetic functions with continuous calculation loops and basic zero-division checks
+* **v2.0 (Modular & Dictionary Dispatch):** Refactored with `OPERATIONS` dictionary mapping, session calculation history (`show_history`), and defensive input validation (`get_valid_float`, `get_valid_operation`)
+* **v3.0 (Object-Oriented):** Encapsulates state (`self.history`, `self.operations`) and all calculation logic inside a clean, reusable `Calculator` class
 
 ### 5. Supplier Evaluation System 📦
 
@@ -119,11 +119,11 @@ A warehouse and procurement inventory tracker that started as a single-item sess
 
 An interactive CLI procurement tool upgraded to a dictionary-based architecture to maintain and manage an active directory of approved suppliers:
 
-* **User Authentication Gate:** Secured with a login system (`login()`) enforcing a 3-attempt lockout limit before granting system access.
+* **Login Practice (v2.0 and v3.0):** Includes a simple login (`login()`) with demo credentials for practice. The program denies access after three failed attempts.
 * **Dictionary-Based CRUD Management:** Stores supplier records in memory with nested attributes (`category` and `status`), supporting adding, viewing, updating status, and deleting suppliers.
 * **Partial-Match Smart Search:** Allows searching suppliers using partial keywords rather than exact full-name matches.
 * **Duplicate Prevention & Validation:** Protects against duplicate entries and empty inputs with defensive exception handling (`try...except ValueError`).
-* **Supplier Statistics:** Displays the total number of suppliers in the list summary using `count_suppliers`.
+* **Supplier Statistics (v3.0):** Displays the total number of suppliers in the list summary using `count_suppliers`.
 * **Modular Architecture:** Refactored into single-responsibility functions (`main`, `show_menu`, `get_choice`, `add_supplier`, `view_suppliers`, `search_supplier`, `update_supplier`, `delete_supplier`) with docstrings and `enumerate` formatting.
 
 ### 8. Vendor Evaluation Matrix 📊
@@ -138,6 +138,16 @@ A modular procurement decision-support CLI application designed to evaluate and 
 * **Zero-Score Selection (`v3.0`):** Selects a qualified vendor even when the weighted score is zero; covered by `test_vendor_matrix.py`.
 * **JSON Data Persistence (`v3.0`):** Automatically saves and loads vendor evaluation records using a local `vendors.json` file (`json.load` / `json.dump`) so data persists across sessions.
 * **Defensive Input & Edge-Case Protection:** Enforces strict `0–100` score boundaries, prevents duplicate vendor entries, handles `ValueError` and `FileNotFoundError` exceptions, and safely manages empty or unqualified vendor lists.
+
+---
+
+## What's New in v1.0.1
+
+This release improves the documentation and practice data across the collection.
+
+* Supplier List Manager v2.0 and v3.0 use invented supplier names and a demo login username for practice. The file descriptions now accurately describe the login and total supplier count.
+* The generated `vendors.json` file is excluded by `.gitignore`.
+* The README clarifies the calculator versions, supplier statistics, login exercise, and how vendor records are saved.
 
 ---
 
@@ -196,7 +206,7 @@ py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pytest -q
 ```
 
-Each numbered project folder contains scripts that can be run individually. To use Vendor Evaluation Matrix with the included `vendors.json` file, run it from its project folder because it loads and saves the file in the current working directory.
+Each numbered project folder contains scripts that can be run individually. Run Vendor Evaluation Matrix v3.0 from its project folder because it loads and saves `vendors.json` in the current working directory. On the first run, the program starts with an empty vendor list if the file does not exist and creates the file when it first saves vendor records. This generated file is not committed to the repository.
 
 ---
 
@@ -250,6 +260,7 @@ The objective is not only learning Python syntax but also developing problem-sol
 
 ## Version History
 
+* **v1.0.1:** Corrected Supplier List Manager documentation and practice data, excluded generated vendor data, and clarified the README.
 * **v1.0.0:** Standardized Python file documentation and completed the README. All 18 automated tests pass.
 
 ---

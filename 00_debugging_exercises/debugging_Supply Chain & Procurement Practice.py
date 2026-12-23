@@ -17,8 +17,8 @@ Focus: Dictionaries, Loops, Conditionals, Accumulators, and Error Handling (.get
 # Challenge 1: Total Inventory Valuation
 # Fixed: Added .items() to loop and used += accumulator instead of overwriting.
 # ==============================================================================
-stock_1 = {"Hydraulic Filter": 10, "Bussmann Fuse": 20, "Fuel Pump": 2}
-prices_1 = {"Hydraulic Filter": 12, "Bussmann Fuse": 3, "Fuel Pump": 45}
+stock_1 = {"Hydraulic Filter": 10, "Blade Fuse": 20, "Fuel Pump": 2}
+prices_1 = {"Hydraulic Filter": 12, "Blade Fuse": 3, "Fuel Pump": 45}
 
 total_value = 0
 for item, qty in stock_1.items():
@@ -33,7 +33,7 @@ print(f"1. Total Inventory Value: {total_value} KWD")
 # ==============================================================================
 stock_2 = {
     "Hydraulic Filter": 15,
-    "Bussmann Fuse": 4,
+    "Blade Fuse": 4,
     "Fuel Pump": 2,
     "Oil Seal": 10,
     "Spark Plug": 8
@@ -51,7 +51,7 @@ print(f"2. Low Stock Items: {low_items} | Count: {len(low_items)}")
 # Challenge 3: Updating Stock from Incoming Shipment
 # Fixed: Used .items() in loop, checked membership directly in dict keys, used +=.
 # ==============================================================================
-current_stock = {"Hydraulic Filter": 10, "Bussmann Fuse": 25}
+current_stock = {"Hydraulic Filter": 10, "Blade Fuse": 25}
 received_shipment = {"Hydraulic Filter": 5, "Oil Seal": 12}
 
 for item, new_qty in received_shipment.items():
@@ -67,7 +67,7 @@ print(f"3. Updated Stock: {current_stock}")
 # Challenge 4: Applying 10% Vendor Discount on Items > 20 KWD
 # Fixed: Changed < to >, fixed variable case sensitivity (Prices -> price).
 # ==============================================================================
-prices_4 = {"Hydraulic Filter": 25, "Bussmann Fuse": 5, "Fuel Pump": 50, "Oil Seal": 10}
+prices_4 = {"Hydraulic Filter": 25, "Blade Fuse": 5, "Fuel Pump": 50, "Oil Seal": 10}
 final_bill = 0
 
 for item, price in prices_4.items():
@@ -83,7 +83,7 @@ print(f"4. Final Bill After Discount: {final_bill} KWD")
 # Challenge 5: Finding the Cheapest Spare Part
 # Fixed: Initialized cheapest_price with float('inf') instead of 0.
 # ==============================================================================
-prices_5 = {"Hydraulic Filter": 25, "Bussmann Fuse": 5, "Fuel Pump": 50, "Oil Seal": 10}
+prices_5 = {"Hydraulic Filter": 25, "Blade Fuse": 5, "Fuel Pump": 50, "Oil Seal": 10}
 cheapest_price = float("inf")
 cheapest_item = ""
 
@@ -99,8 +99,8 @@ print(f"5. Cheapest Item: {cheapest_item} ({cheapest_price} KWD)")
 # Challenge 6: Inventory Valuation with Missing Price Protection (.get)
 # Fixed: Replaced prices[item] with prices.get(item, 0) to avoid KeyError, used +=.
 # ==============================================================================
-stock_6 = {"Hydraulic Filter": 10, "Bussmann Fuse": 20, "New Gasket": 5, "Oil Seal": 4}
-prices_6 = {"Hydraulic Filter": 12, "Bussmann Fuse": 3, "Oil Seal": 8}
+stock_6 = {"Hydraulic Filter": 10, "Blade Fuse": 20, "New Gasket": 5, "Oil Seal": 4}
+prices_6 = {"Hydraulic Filter": 12, "Blade Fuse": 3, "Oil Seal": 8}
 
 total_val_6 = 0
 for item, qty in stock_6.items():
@@ -116,7 +116,7 @@ print(f"6. Safe Inventory Value: {total_val_6} KWD")
 # Challenge 7: Counting Deliveries per Vendor (COUNTIF Logic)
 # Fixed: Swapped if/else logic (increment += 1 if exists, initialize = 1 if new).
 # ==============================================================================
-deliveries = ["KGL", "Al-Ghanim", "KGL", "Agility", "KGL", "Al-Ghanim"]
+deliveries = ["Supplier A", "Supplier B", "Supplier A", "Supplier D", "Supplier A", "Supplier B"]
 vendor_counts = {}
 
 for vendor in deliveries:
@@ -154,8 +154,8 @@ print(f"8. Department Totals: {dept_totals}")
 # Challenge 9: Reorder Point Alert Report
 # Fixed: Changed () tuple to [] list, fixed dict typo, changed > to <=.
 # ==============================================================================
-stock_9 = {"Hydraulic Filter": 8, "Bussmann Fuse": 30, "Fuel Pump": 2, "Oil Seal": 15}
-reorder_level = {"Hydraulic Filter": 10, "Bussmann Fuse": 20, "Fuel Pump": 5, "Oil Seal": 15}
+stock_9 = {"Hydraulic Filter": 8, "Blade Fuse": 30, "Fuel Pump": 2, "Oil Seal": 15}
+reorder_level = {"Hydraulic Filter": 10, "Blade Fuse": 20, "Fuel Pump": 5, "Oil Seal": 15}
 
 items_to_order = []
 for item, qty in stock_9.items():
@@ -169,8 +169,8 @@ print(f"9. Items to Reorder: {items_to_order}")
 # Challenge 10: Generating Purchase Order Quantities up to Max Stock
 # Fixed: Initialized {} dict instead of [], added .items(), calculated target - qty.
 # ==============================================================================
-stock_10 = {"Hydraulic Filter": 8, "Bussmann Fuse": 30, "Fuel Pump": 2, "Oil Seal": 15}
-max_stock = {"Hydraulic Filter": 20, "Bussmann Fuse": 30, "Fuel Pump": 10, "Oil Seal": 25}
+stock_10 = {"Hydraulic Filter": 8, "Blade Fuse": 30, "Fuel Pump": 2, "Oil Seal": 15}
+max_stock = {"Hydraulic Filter": 20, "Blade Fuse": 30, "Fuel Pump": 10, "Oil Seal": 25}
 
 purchase_order = {}
 for item, qty in stock_10.items():
